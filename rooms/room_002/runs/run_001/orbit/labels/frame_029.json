@@ -1,0 +1,39 @@
+{
+  "image": "frames/frame_029.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        0.0,
+        230.2,
+        333.3,
+        480.0
+      ]
+    },
+    {
+      "class": "air_conditioner",
+      "instance_id": "Air conditioner",
+      "bbox_px": [
+        91.0,
+        0.0,
+        244.3,
+        78.0
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Small wall art",
+      "bbox_px": [
+        143.9,
+        74.8,
+        203.5,
+        155.1
+      ]
+    }
+  ]
+}

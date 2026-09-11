@@ -1,0 +1,23 @@
+{
+  "objects": 174,
+  "meshes": 145,
+  "instances": 17,
+  "classes": [
+    "air_conditioner",
+    "bed",
+    "ceiling_fan",
+    "chair",
+    "clock",
+    "coffee_maker",
+    "door",
+    "dresser",
+    "nightstand",
+    "picture",
+    "table",
+    "telephone",
+    "tv",
+    "window"
+  ],
+  "cycles_denoising": true,
+  "glb_import_meshes": 145
+}

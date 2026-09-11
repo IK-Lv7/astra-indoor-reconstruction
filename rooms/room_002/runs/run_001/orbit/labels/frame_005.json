@@ -1,0 +1,39 @@
+{
+  "image": "frames/frame_005.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        157.6,
+        212.2,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 1.22",
+      "bbox_px": [
+        524.3,
+        62.7,
+        610.8,
+        184.9
+      ]
+    },
+    {
+      "class": "window",
+      "instance_id": "Curtained window",
+      "bbox_px": [
+        0.0,
+        0.0,
+        310.5,
+        480.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "image": "frames/frame_017.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "dresser",
+      "instance_id": "TV armoire",
+      "bbox_px": [
+        251.6,
+        0.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "tv",
+      "instance_id": "CRT television",
+      "bbox_px": [
+        366.6,
+        0.0,
+        640.0,
+        315.7
+      ]
+    },
+    {
+      "class": "table",
+      "instance_id": "Writing desk",
+      "bbox_px": [
+        0.0,
+        400.3,
+        230.1,
+        480.0
+      ]
+    },
+    {
+      "class": "chair",
+      "instance_id": "Desk chair",
+      "bbox_px": [
+        0.0,
+        471.0,
+        23.2,
+        480.0
+      ]
+    }
+  ]
+}

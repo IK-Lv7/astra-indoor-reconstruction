@@ -1,0 +1,217 @@
+{
+  "image": "renders/view_01.png",
+  "camera": {
+    "name": "01 Twin beds",
+    "location": [
+      0.32,
+      3.97,
+      1.62
+    ],
+    "rotation_euler": [
+      1.4682,
+      -0.0,
+      -2.5692
+    ],
+    "lens_mm": 23.0,
+    "sensor_width_mm": 36.0,
+    "clip_start": 0.10000000149011612
+  },
+  "resolution": [
+    960,
+    720
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        21.1,
+        331.9,
+        514.8,
+        643.1
+      ],
+      "bbox_normalized": [
+        0.022,
+        0.4609,
+        0.5362,
+        0.8932
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        282.5,
+        347.5,
+        913.3,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.2943,
+        0.4827,
+        0.9514,
+        1.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "Central nightstand",
+      "bbox_px": [
+        422.5,
+        416.2,
+        565.0,
+        564.4
+      ],
+      "bbox_normalized": [
+        0.4401,
+        0.5781,
+        0.5885,
+        0.7839
+      ]
+    },
+    {
+      "class": "telephone",
+      "instance_id": "Telephone",
+      "bbox_px": [
+        452.1,
+        406.5,
+        499.3,
+        432.5
+      ],
+      "bbox_normalized": [
+        0.4709,
+        0.5646,
+        0.5201,
+        0.6007
+      ]
+    },
+    {
+      "class": "clock",
+      "instance_id": "Alarm clock",
+      "bbox_px": [
+        506.2,
+        410.6,
+        543.6,
+        435.2
+      ],
+      "bbox_normalized": [
+        0.5273,
+        0.5702,
+        0.5663,
+        0.6045
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 1.22",
+      "bbox_px": [
+        379.8,
+        213.0,
+        429.0,
+        306.3
+      ],
+      "bbox_normalized": [
+        0.3956,
+        0.2958,
+        0.4469,
+        0.4255
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 3.58",
+      "bbox_px": [
+        664.4,
+        182.9,
+        747.2,
+        309.7
+      ],
+      "bbox_normalized": [
+        0.6921,
+        0.254,
+        0.7783,
+        0.4301
+      ]
+    },
+    {
+      "class": "window",
+      "instance_id": "Curtained window",
+      "bbox_px": [
+        0.0,
+        94.9,
+        171.7,
+        588.5
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.1318,
+        0.1788,
+        0.8174
+      ]
+    },
+    {
+      "class": "chair",
+      "instance_id": "Desk chair",
+      "bbox_px": [
+        0.0,
+        713.6,
+        81.6,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.9911,
+        0.085,
+        1.0
+      ]
+    },
+    {
+      "class": "air_conditioner",
+      "instance_id": "Air conditioner",
+      "bbox_px": [
+        908.4,
+        0.0,
+        960.0,
+        138.9
+      ],
+      "bbox_normalized": [
+        0.9462,
+        0.0,
+        1.0,
+        0.1929
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Small wall art",
+      "bbox_px": [
+        958.3,
+        97.6,
+        960.0,
+        264.2
+      ],
+      "bbox_normalized": [
+        0.9982,
+        0.1355,
+        1.0,
+        0.367
+      ]
+    },
+    {
+      "class": "ceiling_fan",
+      "instance_id": "Ceiling fan",
+      "bbox_px": [
+        21.2,
+        0.0,
+        458.9,
+        128.6
+      ],
+      "bbox_normalized": [
+        0.0221,
+        0.0,
+        0.478,
+        0.1786
+      ]
+    }
+  ]
+}

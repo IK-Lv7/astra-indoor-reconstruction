@@ -1,0 +1,55 @@
+{
+  "run_id": "run_001",
+  "room_id": "room_002",
+  "created_at": "2026-09-11T07:22:00.573612+00:00",
+  "tool": "Codex direct Blender Python",
+  "model": "GPT-6",
+  "status": "rendering",
+  "inputs": {
+    "photos": [
+      {
+        "path": "../../photos/input/.gitkeep",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "../../photos/input/2673737.jpg",
+        "sha256": "a1ec096201d3ef3f5e51a5b8c12ce572eeda3adbc5c4e04853359807ed1dbaab"
+      },
+      {
+        "path": "../../photos/input/2673738.jpg",
+        "sha256": "a8e9fd3186bdbf4bc316cc37cd1297379553408a6e1bffb3b95dc7b99b0b24df"
+      },
+      {
+        "path": "../../photos/input/2673739.jpg",
+        "sha256": "586c4f82d07f65b21bf068a082f9d9a6b1c6ab73a7577d2162ddbb6c5c2d737f"
+      }
+    ],
+    "prompt": "prompt.md"
+  },
+  "code": {
+    "entrypoint": "build_scene.py",
+    "blender_version": "4.5.3",
+    "run_command": "/home/ikumi/.local/opt/blender-material-study/blender-4.5.3-linux-x64/blender -b -t 8 --python rooms/room_002/runs/run_001/build_scene.py"
+  },
+  "outputs": {
+    "models": [
+      "models/scene.blend",
+      "models/scene.glb"
+    ],
+    "renders": "renders/view_*.png",
+    "labels": "labels/labels.json",
+    "orbit_demo": "orbit/orbit.gif",
+    "orbit_labeled": "orbit/orbit_labeled.gif",
+    "gallery": "index.html"
+  },
+  "human_intervention": [
+    "User supplied three photos and requested generation."
+  ],
+  "revisions": [
+    "Compared single Cycles preview; corrected handedness, arch joins, stone pattern scale, cloth ripple amplitude and exposure."
+  ],
+  "duration": {
+    "started_at": "2026-09-11T07:22:00.573958+00:00",
+    "scope": "full production render onward; preparatory authoring excluded"
+  }
+}

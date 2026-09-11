@@ -1,0 +1,39 @@
+{
+  "image": "frames/frame_016.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "dresser",
+      "instance_id": "TV armoire",
+      "bbox_px": [
+        158.3,
+        0.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "tv",
+      "instance_id": "CRT television",
+      "bbox_px": [
+        291.5,
+        0.0,
+        640.0,
+        311.5
+      ]
+    },
+    {
+      "class": "table",
+      "instance_id": "Writing desk",
+      "bbox_px": [
+        0.0,
+        412.2,
+        154.5,
+        480.0
+      ]
+    }
+  ]
+}

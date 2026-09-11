@@ -1,0 +1,49 @@
+{
+  "image": "frames/frame_030.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        0.0,
+        222.8,
+        405.3,
+        480.0
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 3.58",
+      "bbox_px": [
+        0.0,
+        45.6,
+        14.3,
+        186.1
+      ]
+    },
+    {
+      "class": "air_conditioner",
+      "instance_id": "Air conditioner",
+      "bbox_px": [
+        183.8,
+        2.3,
+        323.3,
+        83.9
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Small wall art",
+      "bbox_px": [
+        229.0,
+        78.1,
+        282.0,
+        156.2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "image": "renders/view_04.png",
+  "camera": {
+    "name": "04 Bed detail",
+    "location": [
+      2.32,
+      3.32,
+      1.4
+    ],
+    "rotation_euler": [
+      1.4089,
+      0.0,
+      -2.7023
+    ],
+    "lens_mm": 30.0,
+    "sensor_width_mm": 36.0,
+    "clip_start": 0.10000000149011612
+  },
+  "resolution": [
+    960,
+    720
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        0.0,
+        247.1,
+        779.5,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.3432,
+        0.812,
+        1.0
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        861.1,
+        256.6,
+        960.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.897,
+        0.3563,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "Central nightstand",
+      "bbox_px": [
+        691.6,
+        403.6,
+        948.6,
+        715.0
+      ],
+      "bbox_normalized": [
+        0.7204,
+        0.5606,
+        0.9881,
+        0.993
+      ]
+    },
+    {
+      "class": "telephone",
+      "instance_id": "Telephone",
+      "bbox_px": [
+        721.6,
+        386.8,
+        812.3,
+        440.3
+      ],
+      "bbox_normalized": [
+        0.7517,
+        0.5372,
+        0.8462,
+        0.6115
+      ]
+    },
+    {
+      "class": "clock",
+      "instance_id": "Alarm clock",
+      "bbox_px": [
+        836.9,
+        392.7,
+        912.3,
+        442.8
+      ],
+      "bbox_normalized": [
+        0.8718,
+        0.5454,
+        0.9503,
+        0.615
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 1.22",
+      "bbox_px": [
+        487.7,
+        6.2,
+        594.6,
+        196.3
+      ],
+      "bbox_normalized": [
+        0.508,
+        0.0086,
+        0.6194,
+        0.2726
+      ]
+    },
+    {
+      "class": "window",
+      "instance_id": "Curtained window",
+      "bbox_px": [
+        0.0,
+        0.0,
+        91.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.0948,
+        1.0
+      ]
+    }
+  ]
+}

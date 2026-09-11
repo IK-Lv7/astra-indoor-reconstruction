@@ -1,0 +1,59 @@
+{
+  "image": "frames/frame_025.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        0.0,
+        339.0,
+        15.2,
+        480.0
+      ]
+    },
+    {
+      "class": "table",
+      "instance_id": "Writing desk",
+      "bbox_px": [
+        384.2,
+        353.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "chair",
+      "instance_id": "Desk chair",
+      "bbox_px": [
+        337.4,
+        366.4,
+        623.6,
+        480.0
+      ]
+    },
+    {
+      "class": "coffee_maker",
+      "instance_id": "Coffee maker",
+      "bbox_px": [
+        444.4,
+        319.2,
+        563.0,
+        430.8
+      ]
+    },
+    {
+      "class": "door",
+      "instance_id": "Entry door",
+      "bbox_px": [
+        401.8,
+        57.9,
+        512.1,
+        480.0
+      ]
+    }
+  ]
+}

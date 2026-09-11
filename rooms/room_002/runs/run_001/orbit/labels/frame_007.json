@@ -1,0 +1,29 @@
+{
+  "image": "frames/frame_007.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        306.7,
+        218.7,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "window",
+      "instance_id": "Curtained window",
+      "bbox_px": [
+        173.8,
+        0.0,
+        475.7,
+        459.5
+      ]
+    }
+  ]
+}

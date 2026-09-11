@@ -1,0 +1,99 @@
+{
+  "image": "frames/frame_018.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        0.0,
+        220.8,
+        557.9,
+        480.0
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        307.1,
+        210.5,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "Central nightstand",
+      "bbox_px": [
+        257.5,
+        285.3,
+        389.1,
+        432.6
+      ]
+    },
+    {
+      "class": "telephone",
+      "instance_id": "Telephone",
+      "bbox_px": [
+        274.0,
+        283.5,
+        319.6,
+        311.7
+      ]
+    },
+    {
+      "class": "clock",
+      "instance_id": "Alarm clock",
+      "bbox_px": [
+        315.7,
+        277.4,
+        348.9,
+        300.4
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 1.22",
+      "bbox_px": [
+        77.5,
+        64.8,
+        161.5,
+        187.6
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 3.58",
+      "bbox_px": [
+        387.5,
+        98.6,
+        434.5,
+        185.0
+      ]
+    },
+    {
+      "class": "air_conditioner",
+      "instance_id": "Air conditioner",
+      "bbox_px": [
+        569.2,
+        22.9,
+        640.0,
+        100.3
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Small wall art",
+      "bbox_px": [
+        604.4,
+        91.2,
+        640.0,
+        161.4
+      ]
+    }
+  ]
+}

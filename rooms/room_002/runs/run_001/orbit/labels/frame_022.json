@@ -1,0 +1,59 @@
+{
+  "image": "frames/frame_022.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "dresser",
+      "instance_id": "TV armoire",
+      "bbox_px": [
+        630.7,
+        0.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "table",
+      "instance_id": "Writing desk",
+      "bbox_px": [
+        167.5,
+        336.9,
+        617.0,
+        480.0
+      ]
+    },
+    {
+      "class": "chair",
+      "instance_id": "Desk chair",
+      "bbox_px": [
+        129.7,
+        356.1,
+        376.8,
+        480.0
+      ]
+    },
+    {
+      "class": "coffee_maker",
+      "instance_id": "Coffee maker",
+      "bbox_px": [
+        229.7,
+        306.3,
+        325.8,
+        417.3
+      ]
+    },
+    {
+      "class": "door",
+      "instance_id": "Entry door",
+      "bbox_px": [
+        173.1,
+        66.1,
+        273.7,
+        479.6
+      ]
+    }
+  ]
+}

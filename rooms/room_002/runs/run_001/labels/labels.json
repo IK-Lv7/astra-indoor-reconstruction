@@ -1,0 +1,927 @@
+[
+  {
+    "image": "renders/view_01.png",
+    "camera": {
+      "name": "01 Twin beds",
+      "location": [
+        0.32,
+        3.97,
+        1.62
+      ],
+      "rotation_euler": [
+        1.4682,
+        -0.0,
+        -2.5692
+      ],
+      "lens_mm": 23.0,
+      "sensor_width_mm": 36.0,
+      "clip_start": 0.10000000149011612
+    },
+    "resolution": [
+      960,
+      720
+    ],
+    "detections": [
+      {
+        "class": "bed",
+        "instance_id": "Bed left",
+        "bbox_px": [
+          21.1,
+          331.9,
+          514.8,
+          643.1
+        ],
+        "bbox_normalized": [
+          0.022,
+          0.4609,
+          0.5362,
+          0.8932
+        ]
+      },
+      {
+        "class": "bed",
+        "instance_id": "Bed right",
+        "bbox_px": [
+          282.5,
+          347.5,
+          913.3,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.2943,
+          0.4827,
+          0.9514,
+          1.0
+        ]
+      },
+      {
+        "class": "nightstand",
+        "instance_id": "Central nightstand",
+        "bbox_px": [
+          422.5,
+          416.2,
+          565.0,
+          564.4
+        ],
+        "bbox_normalized": [
+          0.4401,
+          0.5781,
+          0.5885,
+          0.7839
+        ]
+      },
+      {
+        "class": "telephone",
+        "instance_id": "Telephone",
+        "bbox_px": [
+          452.1,
+          406.5,
+          499.3,
+          432.5
+        ],
+        "bbox_normalized": [
+          0.4709,
+          0.5646,
+          0.5201,
+          0.6007
+        ]
+      },
+      {
+        "class": "clock",
+        "instance_id": "Alarm clock",
+        "bbox_px": [
+          506.2,
+          410.6,
+          543.6,
+          435.2
+        ],
+        "bbox_normalized": [
+          0.5273,
+          0.5702,
+          0.5663,
+          0.6045
+        ]
+      },
+      {
+        "class": "picture",
+        "instance_id": "Botanical print 1.22",
+        "bbox_px": [
+          379.8,
+          213.0,
+          429.0,
+          306.3
+        ],
+        "bbox_normalized": [
+          0.3956,
+          0.2958,
+          0.4469,
+          0.4255
+        ]
+      },
+      {
+        "class": "picture",
+        "instance_id": "Botanical print 3.58",
+        "bbox_px": [
+          664.4,
+          182.9,
+          747.2,
+          309.7
+        ],
+        "bbox_normalized": [
+          0.6921,
+          0.254,
+          0.7783,
+          0.4301
+        ]
+      },
+      {
+        "class": "window",
+        "instance_id": "Curtained window",
+        "bbox_px": [
+          0.0,
+          94.9,
+          171.7,
+          588.5
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.1318,
+          0.1788,
+          0.8174
+        ]
+      },
+      {
+        "class": "chair",
+        "instance_id": "Desk chair",
+        "bbox_px": [
+          0.0,
+          713.6,
+          81.6,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.9911,
+          0.085,
+          1.0
+        ]
+      },
+      {
+        "class": "air_conditioner",
+        "instance_id": "Air conditioner",
+        "bbox_px": [
+          908.4,
+          0.0,
+          960.0,
+          138.9
+        ],
+        "bbox_normalized": [
+          0.9462,
+          0.0,
+          1.0,
+          0.1929
+        ]
+      },
+      {
+        "class": "picture",
+        "instance_id": "Small wall art",
+        "bbox_px": [
+          958.3,
+          97.6,
+          960.0,
+          264.2
+        ],
+        "bbox_normalized": [
+          0.9982,
+          0.1355,
+          1.0,
+          0.367
+        ]
+      },
+      {
+        "class": "ceiling_fan",
+        "instance_id": "Ceiling fan",
+        "bbox_px": [
+          21.2,
+          0.0,
+          458.9,
+          128.6
+        ],
+        "bbox_normalized": [
+          0.0221,
+          0.0,
+          0.478,
+          0.1786
+        ]
+      }
+    ]
+  },
+  {
+    "image": "renders/view_02.png",
+    "camera": {
+      "name": "02 Television and desk",
+      "location": [
+        4.36,
+        1.58,
+        1.64
+      ],
+      "rotation_euler": [
+        1.5112,
+        0.0,
+        0.7049
+      ],
+      "lens_mm": 23.0,
+      "sensor_width_mm": 36.0,
+      "clip_start": 0.10000000149011612
+    },
+    "resolution": [
+      960,
+      720
+    ],
+    "detections": [
+      {
+        "class": "bed",
+        "instance_id": "Bed left",
+        "bbox_px": [
+          0.0,
+          651.6,
+          960.0,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.9049,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "class": "bed",
+        "instance_id": "Bed right",
+        "bbox_px": [
+          0.0,
+          477.8,
+          169.3,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.6636,
+          0.1763,
+          1.0
+        ]
+      },
+      {
+        "class": "dresser",
+        "instance_id": "TV armoire",
+        "bbox_px": [
+          484.8,
+          4.9,
+          854.3,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.505,
+          0.0068,
+          0.8899,
+          1.0
+        ]
+      },
+      {
+        "class": "tv",
+        "instance_id": "CRT television",
+        "bbox_px": [
+          547.5,
+          243.5,
+          756.0,
+          407.3
+        ],
+        "bbox_normalized": [
+          0.5703,
+          0.3381,
+          0.7875,
+          0.5657
+        ]
+      },
+      {
+        "class": "table",
+        "instance_id": "Writing desk",
+        "bbox_px": [
+          321.7,
+          434.9,
+          546.5,
+          633.1
+        ],
+        "bbox_normalized": [
+          0.3351,
+          0.604,
+          0.5693,
+          0.8794
+        ]
+      },
+      {
+        "class": "chair",
+        "instance_id": "Desk chair",
+        "bbox_px": [
+          310.2,
+          422.7,
+          425.9,
+          634.6
+        ],
+        "bbox_normalized": [
+          0.3231,
+          0.5871,
+          0.4437,
+          0.8813
+        ]
+      },
+      {
+        "class": "coffee_maker",
+        "instance_id": "Coffee maker",
+        "bbox_px": [
+          357.5,
+          406.2,
+          412.8,
+          456.9
+        ],
+        "bbox_normalized": [
+          0.3724,
+          0.5641,
+          0.4299,
+          0.6346
+        ]
+      },
+      {
+        "class": "door",
+        "instance_id": "Entry door",
+        "bbox_px": [
+          319.7,
+          260.5,
+          386.1,
+          541.7
+        ],
+        "bbox_normalized": [
+          0.333,
+          0.3618,
+          0.4022,
+          0.7523
+        ]
+      },
+      {
+        "class": "ceiling_fan",
+        "instance_id": "Ceiling fan",
+        "bbox_px": [
+          0.0,
+          0.0,
+          427.1,
+          101.1
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.0,
+          0.4449,
+          0.1404
+        ]
+      }
+    ]
+  },
+  {
+    "image": "renders/view_03.png",
+    "camera": {
+      "name": "03 Curtain and ceiling",
+      "location": [
+        0.42,
+        3.15,
+        1.65
+      ],
+      "rotation_euler": [
+        1.6106,
+        0.0,
+        -2.0154
+      ],
+      "lens_mm": 22.0,
+      "sensor_width_mm": 36.0,
+      "clip_start": 0.10000000149011612
+    },
+    "resolution": [
+      960,
+      720
+    ],
+    "detections": [
+      {
+        "class": "bed",
+        "instance_id": "Bed left",
+        "bbox_px": [
+          312.7,
+          423.9,
+          828.3,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.3257,
+          0.5888,
+          0.8628,
+          1.0
+        ]
+      },
+      {
+        "class": "bed",
+        "instance_id": "Bed right",
+        "bbox_px": [
+          438.9,
+          477.0,
+          960.0,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.4572,
+          0.6624,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "class": "nightstand",
+        "instance_id": "Central nightstand",
+        "bbox_px": [
+          680.5,
+          544.1,
+          904.0,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.7088,
+          0.7557,
+          0.9417,
+          1.0
+        ]
+      },
+      {
+        "class": "telephone",
+        "instance_id": "Telephone",
+        "bbox_px": [
+          724.6,
+          529.7,
+          794.5,
+          570.3
+        ],
+        "bbox_normalized": [
+          0.7548,
+          0.7357,
+          0.8276,
+          0.7921
+        ]
+      },
+      {
+        "class": "clock",
+        "instance_id": "Alarm clock",
+        "bbox_px": [
+          802.0,
+          545.5,
+          863.6,
+          587.4
+        ],
+        "bbox_normalized": [
+          0.8355,
+          0.7576,
+          0.8996,
+          0.8159
+        ]
+      },
+      {
+        "class": "picture",
+        "instance_id": "Botanical print 1.22",
+        "bbox_px": [
+          654.7,
+          291.4,
+          710.2,
+          398.9
+        ],
+        "bbox_normalized": [
+          0.682,
+          0.4048,
+          0.7398,
+          0.5541
+        ]
+      },
+      {
+        "class": "window",
+        "instance_id": "Curtained window",
+        "bbox_px": [
+          218.3,
+          238.7,
+          450.2,
+          630.2
+        ],
+        "bbox_normalized": [
+          0.2274,
+          0.3315,
+          0.4689,
+          0.8753
+        ]
+      },
+      {
+        "class": "dresser",
+        "instance_id": "TV armoire",
+        "bbox_px": [
+          0.0,
+          0.0,
+          41.2,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.0,
+          0.043,
+          1.0
+        ]
+      },
+      {
+        "class": "tv",
+        "instance_id": "CRT television",
+        "bbox_px": [
+          0.0,
+          276.3,
+          7.3,
+          507.2
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.3837,
+          0.0076,
+          0.7044
+        ]
+      },
+      {
+        "class": "ceiling_fan",
+        "instance_id": "Ceiling fan",
+        "bbox_px": [
+          206.0,
+          0.0,
+          688.0,
+          211.1
+        ],
+        "bbox_normalized": [
+          0.2146,
+          0.0,
+          0.7167,
+          0.2932
+        ]
+      }
+    ]
+  },
+  {
+    "image": "renders/view_04.png",
+    "camera": {
+      "name": "04 Bed detail",
+      "location": [
+        2.32,
+        3.32,
+        1.4
+      ],
+      "rotation_euler": [
+        1.4089,
+        0.0,
+        -2.7023
+      ],
+      "lens_mm": 30.0,
+      "sensor_width_mm": 36.0,
+      "clip_start": 0.10000000149011612
+    },
+    "resolution": [
+      960,
+      720
+    ],
+    "detections": [
+      {
+        "class": "bed",
+        "instance_id": "Bed left",
+        "bbox_px": [
+          0.0,
+          247.1,
+          779.5,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.3432,
+          0.812,
+          1.0
+        ]
+      },
+      {
+        "class": "bed",
+        "instance_id": "Bed right",
+        "bbox_px": [
+          861.1,
+          256.6,
+          960.0,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.897,
+          0.3563,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "class": "nightstand",
+        "instance_id": "Central nightstand",
+        "bbox_px": [
+          691.6,
+          403.6,
+          948.6,
+          715.0
+        ],
+        "bbox_normalized": [
+          0.7204,
+          0.5606,
+          0.9881,
+          0.993
+        ]
+      },
+      {
+        "class": "telephone",
+        "instance_id": "Telephone",
+        "bbox_px": [
+          721.6,
+          386.8,
+          812.3,
+          440.3
+        ],
+        "bbox_normalized": [
+          0.7517,
+          0.5372,
+          0.8462,
+          0.6115
+        ]
+      },
+      {
+        "class": "clock",
+        "instance_id": "Alarm clock",
+        "bbox_px": [
+          836.9,
+          392.7,
+          912.3,
+          442.8
+        ],
+        "bbox_normalized": [
+          0.8718,
+          0.5454,
+          0.9503,
+          0.615
+        ]
+      },
+      {
+        "class": "picture",
+        "instance_id": "Botanical print 1.22",
+        "bbox_px": [
+          487.7,
+          6.2,
+          594.6,
+          196.3
+        ],
+        "bbox_normalized": [
+          0.508,
+          0.0086,
+          0.6194,
+          0.2726
+        ]
+      },
+      {
+        "class": "window",
+        "instance_id": "Curtained window",
+        "bbox_px": [
+          0.0,
+          0.0,
+          91.0,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.0,
+          0.0948,
+          1.0
+        ]
+      }
+    ]
+  },
+  {
+    "image": "renders/view_05.png",
+    "camera": {
+      "name": "05 Reverse overview",
+      "location": [
+        4.44,
+        3.85,
+        1.66
+      ],
+      "rotation_euler": [
+        1.4944,
+        -0.0,
+        2.337
+      ],
+      "lens_mm": 23.0,
+      "sensor_width_mm": 36.0,
+      "clip_start": 0.10000000149011612
+    },
+    "resolution": [
+      960,
+      720
+    ],
+    "detections": [
+      {
+        "class": "bed",
+        "instance_id": "Bed left",
+        "bbox_px": [
+          0.0,
+          371.8,
+          551.4,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.5164,
+          0.5743,
+          1.0
+        ]
+      },
+      {
+        "class": "bed",
+        "instance_id": "Bed right",
+        "bbox_px": [
+          303.5,
+          355.5,
+          766.4,
+          661.6
+        ],
+        "bbox_normalized": [
+          0.3161,
+          0.4938,
+          0.7983,
+          0.9188
+        ]
+      },
+      {
+        "class": "nightstand",
+        "instance_id": "Central nightstand",
+        "bbox_px": [
+          246.7,
+          444.6,
+          403.8,
+          608.6
+        ],
+        "bbox_normalized": [
+          0.257,
+          0.6175,
+          0.4206,
+          0.8453
+        ]
+      },
+      {
+        "class": "telephone",
+        "instance_id": "Telephone",
+        "bbox_px": [
+          271.0,
+          441.7,
+          326.1,
+          473.5
+        ],
+        "bbox_normalized": [
+          0.2823,
+          0.6135,
+          0.3397,
+          0.6576
+        ]
+      },
+      {
+        "class": "clock",
+        "instance_id": "Alarm clock",
+        "bbox_px": [
+          317.6,
+          434.0,
+          356.7,
+          460.2
+        ],
+        "bbox_normalized": [
+          0.3308,
+          0.6028,
+          0.3716,
+          0.6392
+        ]
+      },
+      {
+        "class": "picture",
+        "instance_id": "Botanical print 1.22",
+        "bbox_px": [
+          15.6,
+          187.4,
+          124.8,
+          336.1
+        ],
+        "bbox_normalized": [
+          0.0163,
+          0.2603,
+          0.13,
+          0.4669
+        ]
+      },
+      {
+        "class": "picture",
+        "instance_id": "Botanical print 3.58",
+        "bbox_px": [
+          391.7,
+          232.7,
+          441.1,
+          327.9
+        ],
+        "bbox_normalized": [
+          0.4081,
+          0.3232,
+          0.4594,
+          0.4555
+        ]
+      },
+      {
+        "class": "dresser",
+        "instance_id": "TV armoire",
+        "bbox_px": [
+          958.0,
+          0.0,
+          960.0,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.9979,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "class": "chair",
+        "instance_id": "Desk chair",
+        "bbox_px": [
+          930.8,
+          495.7,
+          960.0,
+          720.0
+        ],
+        "bbox_normalized": [
+          0.9696,
+          0.6885,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "class": "air_conditioner",
+        "instance_id": "Air conditioner",
+        "bbox_px": [
+          571.6,
+          186.6,
+          694.8,
+          242.3
+        ],
+        "bbox_normalized": [
+          0.5954,
+          0.2592,
+          0.7238,
+          0.3365
+        ]
+      },
+      {
+        "class": "picture",
+        "instance_id": "Small wall art",
+        "bbox_px": [
+          606.0,
+          240.4,
+          654.8,
+          303.4
+        ],
+        "bbox_normalized": [
+          0.6312,
+          0.3339,
+          0.682,
+          0.4214
+        ]
+      },
+      {
+        "class": "ceiling_fan",
+        "instance_id": "Ceiling fan",
+        "bbox_px": [
+          330.2,
+          0.0,
+          798.8,
+          154.9
+        ],
+        "bbox_normalized": [
+          0.344,
+          0.0,
+          0.8321,
+          0.2152
+        ]
+      }
+    ]
+  }
+]

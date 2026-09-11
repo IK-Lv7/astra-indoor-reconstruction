@@ -1,0 +1,49 @@
+{
+  "image": "frames/frame_010.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        529.9,
+        258.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "window",
+      "instance_id": "Curtained window",
+      "bbox_px": [
+        419.4,
+        0.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "dresser",
+      "instance_id": "TV armoire",
+      "bbox_px": [
+        0.0,
+        0.0,
+        204.4,
+        480.0
+      ]
+    },
+    {
+      "class": "tv",
+      "instance_id": "CRT television",
+      "bbox_px": [
+        0.0,
+        0.0,
+        129.8,
+        401.5
+      ]
+    }
+  ]
+}

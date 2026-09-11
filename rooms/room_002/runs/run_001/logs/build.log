@@ -1,0 +1,1116 @@
+Info: Saved as "scene.blend"
+INFO Draco mesh compression is available, use library at /home/ikumi/.local/opt/blender-material-study/blender-4.5.3-linux-x64/4.5/scripts/addons_core/io_scene_gltf2/libextern_draco.so
+16:22:22 | INFO: Starting glTF 2.0 export
+16:22:22 | INFO: Extracting primitive: Cube.115
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.116
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.117
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.118
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.043
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.044
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.045
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.046
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.047
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Arched stone surround
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Arched stone surround.001
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Arched stone surround.002
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.021
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.022
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.023
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.024
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.026
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.027
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.025
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Rumpled draped cotton sheet
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.028
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.020
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.030
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.032
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.033
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.035
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.036
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.031
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.034
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Rumpled draped cotton sheet.001
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.037
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.029
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.050
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.051
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.048
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.049
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.001
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.054
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.055
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.052
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.053
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.002
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.001
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.121
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.010
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.011
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.012
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.009
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.122
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.123
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.124
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.125
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.126
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.038
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.039
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.040
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.041
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Circular tray ceiling
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.112
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.007
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.097
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.098
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | WARNING: Unsupported light source AREA
+16:22:22 | INFO: Extracting primitive: Cube.003
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.085
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.057
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.058
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.059
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.060
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.061
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.062
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.063
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.064
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.065
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.066
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.067
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.068
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.069
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.070
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.071
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.072
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.073
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.074
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.075
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.076
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.077
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.078
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.079
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.080
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.081
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.082
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.083
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.084
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.056
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.111
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.107
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.110
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.105
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.106
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.108
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.109
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.104
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.008
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.114
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.113
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.004
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.002
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.019
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | WARNING: Unsupported light source AREA
+16:22:22 | WARNING: Unsupported light source AREA
+16:22:22 | WARNING: Unsupported light source AREA
+16:22:22 | WARNING: Unsupported light source AREA
+16:22:22 | INFO: Extracting primitive: Cube.010
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.011
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.013
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.014
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.016
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.017
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.119
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.120
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.006
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.007
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.008
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.009
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.042
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.088
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.089
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.090
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.091
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.092
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.086
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.087
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.003
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.004
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.005
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Sphere.006
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.093
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.094
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.095
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.096
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.005
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.012
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.015
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.018
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | WARNING: Unsupported light source AREA
+16:22:22 | INFO: Extracting primitive: Cube.100
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.101
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.102
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.103
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Extracting primitive: Cube.099
+16:22:22 | INFO: Primitives created: 1
+16:22:22 | INFO: Finished glTF 2.0 export in 0.11854004859924316 s
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Fra:1 Mem:30.51M (Peak 30.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Carpet floor
+Fra:1 Mem:30.51M (Peak 30.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall
+Fra:1 Mem:30.51M (Peak 30.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround.001
+Fra:1 Mem:30.52M (Peak 30.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround.002
+Fra:1 Mem:30.54M (Peak 30.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier
+Fra:1 Mem:30.55M (Peak 30.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.001
+Fra:1 Mem:30.56M (Peak 30.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.003
+Fra:1 Mem:30.56M (Peak 30.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding
+Fra:1 Mem:30.56M (Peak 30.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.001
+Fra:1 Mem:30.57M (Peak 30.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.002
+Fra:1 Mem:30.58M (Peak 30.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.003
+Fra:1 Mem:30.58M (Peak 30.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding.001
+Fra:1 Mem:30.58M (Peak 30.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.004
+Fra:1 Mem:30.58M (Peak 30.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.005
+Fra:1 Mem:30.58M (Peak 30.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding.002
+Fra:1 Mem:30.59M (Peak 30.59M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Circular tray ceiling
+Fra:1 Mem:30.61M (Peak 30.61M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mattress
+Fra:1 Mem:30.62M (Peak 30.62M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet
+Fra:1 Mem:30.76M (Peak 30.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow
+Fra:1 Mem:30.90M (Peak 30.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam
+Fra:1 Mem:30.91M (Peak 30.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.001
+Fra:1 Mem:30.92M (Peak 30.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.001
+Fra:1 Mem:30.96M (Peak 30.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.002
+Fra:1 Mem:31.01M (Peak 31.01M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.003
+Fra:1 Mem:31.02M (Peak 31.02M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sheet folded foot band
+Fra:1 Mem:31.06M (Peak 31.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut bed base.001
+Fra:1 Mem:31.12M (Peak 31.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mattress.001
+Fra:1 Mem:31.12M (Peak 31.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet.001
+Fra:1 Mem:31.22M (Peak 31.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.004
+Fra:1 Mem:31.39M (Peak 31.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.005
+Fra:1 Mem:31.39M (Peak 31.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.006
+Fra:1 Mem:31.42M (Peak 31.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.007
+Fra:1 Mem:31.49M (Peak 31.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sheet folded foot band.001
+Fra:1 Mem:31.52M (Peak 31.52M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bedside cabinet
+Fra:1 Mem:31.56M (Peak 31.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bedside top
+Fra:1 Mem:31.67M (Peak 31.67M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain filtered daylight
+Fra:1 Mem:31.65M (Peak 31.67M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.003
+Fra:1 Mem:31.66M (Peak 31.67M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer
+Fra:1 Mem:31.66M (Peak 31.67M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer pull
+Fra:1 Mem:31.67M (Peak 31.67M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.001
+Fra:1 Mem:31.71M (Peak 31.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce
+Fra:1 Mem:31.68M (Peak 31.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Warm ceiling fixture
+Fra:1 Mem:31.68M (Peak 31.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade.002
+Fra:1 Mem:31.69M (Peak 31.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit
+Fra:1 Mem:31.69M (Peak 31.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit.002
+Fra:1 Mem:31.70M (Peak 31.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit.003
+Fra:1 Mem:31.71M (Peak 31.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold frame
+Fra:1 Mem:31.74M (Peak 31.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ivory mat
+Fra:1 Mem:31.73M (Peak 31.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Black print field
+Fra:1 Mem:31.77M (Peak 31.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Flower stem
+Fra:1 Mem:31.76M (Peak 31.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold frame.001
+Fra:1 Mem:31.74M (Peak 31.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ivory mat.001
+Fra:1 Mem:31.76M (Peak 31.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Black print field.001
+Fra:1 Mem:31.76M (Peak 31.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Flower stem.001
+Fra:1 Mem:31.77M (Peak 31.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window recess
+Fra:1 Mem:31.77M (Peak 31.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat
+Fra:1 Mem:31.82M (Peak 31.82M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade
+Fra:1 Mem:31.81M (Peak 31.82M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.001
+Fra:1 Mem:31.85M (Peak 31.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.002
+Fra:1 Mem:31.85M (Peak 31.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.003
+Fra:1 Mem:31.90M (Peak 31.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.007
+Fra:1 Mem:32.00M (Peak 32.00M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.008
+Fra:1 Mem:32.03M (Peak 32.03M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.009
+Fra:1 Mem:32.03M (Peak 32.03M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.010
+Fra:1 Mem:32.08M (Peak 32.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.011
+Fra:1 Mem:32.07M (Peak 32.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.012
+Fra:1 Mem:32.20M (Peak 32.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.013
+Fra:1 Mem:32.19M (Peak 32.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.014
+Fra:1 Mem:32.21M (Peak 32.21M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.015
+Fra:1 Mem:32.23M (Peak 32.23M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.016
+Fra:1 Mem:32.24M (Peak 32.24M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.018
+Fra:1 Mem:32.24M (Peak 32.24M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.019
+Fra:1 Mem:32.29M (Peak 32.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.020
+Fra:1 Mem:32.31M (Peak 32.31M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.021
+Fra:1 Mem:32.40M (Peak 32.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.022
+Fra:1 Mem:32.37M (Peak 32.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.023
+Fra:1 Mem:32.42M (Peak 32.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.024
+Fra:1 Mem:32.49M (Peak 32.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.025
+Fra:1 Mem:32.49M (Peak 32.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.026
+Fra:1 Mem:32.50M (Peak 32.50M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.027
+Fra:1 Mem:32.50M (Peak 32.50M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pelmet
+Fra:1 Mem:32.61M (Peak 32.61M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side
+Fra:1 Mem:32.65M (Peak 32.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side.001
+Fra:1 Mem:32.61M (Peak 32.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet back
+Fra:1 Mem:32.59M (Peak 32.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.002
+Fra:1 Mem:32.62M (Peak 32.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.001
+Fra:1 Mem:32.70M (Peak 32.70M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.003
+Fra:1 Mem:32.71M (Peak 32.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front
+Fra:1 Mem:32.71M (Peak 32.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle
+Fra:1 Mem:32.71M (Peak 32.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.001
+Fra:1 Mem:32.78M (Peak 32.78M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.001
+Fra:1 Mem:32.79M (Peak 32.79M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.001
+Fra:1 Mem:32.83M (Peak 32.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.002
+Fra:1 Mem:32.90M (Peak 32.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade
+Fra:1 Mem:32.89M (Peak 32.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.002
+Fra:1 Mem:32.89M (Peak 32.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.003
+Fra:1 Mem:32.91M (Peak 32.92M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.003
+Fra:1 Mem:32.91M (Peak 32.92M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curved CRT screen
+Fra:1 Mem:32.93M (Peak 32.93M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk surface
+Fra:1 Mem:33.03M (Peak 33.03M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Motor
+Fra:1 Mem:33.05M (Peak 33.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg
+Fra:1 Mem:33.05M (Peak 33.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan downrod
+Fra:1 Mem:33.06M (Peak 33.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.001
+Fra:1 Mem:33.08M (Peak 33.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.003
+Fra:1 Mem:33.08M (Peak 33.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair seat
+Fra:1 Mem:33.08M (Peak 33.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg
+Fra:1 Mem:33.16M (Peak 33.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.001
+Fra:1 Mem:33.18M (Peak 33.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wall art frame
+Fra:1 Mem:33.17M (Peak 33.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.002
+Fra:1 Mem:33.26M (Peak 33.26M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.003
+Fra:1 Mem:33.34M (Peak 33.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back post.001
+Fra:1 Mem:33.35M (Peak 33.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent.002
+Fra:1 Mem:33.33M (Peak 33.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back
+Fra:1 Mem:33.33M (Peak 33.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coffee appliance
+Fra:1 Mem:33.33M (Peak 33.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coffee pot
+Fra:1 Mem:33.36M (Peak 33.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Entry dark doorway
+Fra:1 Mem:33.43M (Peak 33.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door inset
+Fra:1 Mem:33.43M (Peak 33.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent
+Fra:1 Mem:33.43M (Peak 33.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle
+Fra:1 Mem:33.44M (Peak 33.44M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC housing
+Fra:1 Mem:33.46M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:26.08M (Peak 33.46M) | Time:00:00.01 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:26.06M (Peak 33.46M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:1.74M, Peak:1.74M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:3.11M, Peak:4.26M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:3.11M, Peak:4.26M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:3.11M, Peak:4.26M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.02 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.02 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.02 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.02 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.02 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.02 | Mem:4.80M, Peak:4.80M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.02 | Mem:4.80M, Peak:4.80M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.02 | Mem:5.03M, Peak:5.11M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:27.99M (Peak 33.46M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:27.99M (Peak 33.46M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:78.17M (Peak 78.17M) | Time:00:00.66 | Remaining:00:14.69 | Mem:55.21M, Peak:55.21M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:15.39 | Mem:55.21M, Peak:55.21M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:15.39 | Mem:55.21M, Peak:55.21M | Scene, ViewLayer | Finished
+Saved: '/home/ikumi/astra-indoor-reconstruction/rooms/room_002/runs/run_001/renders/view_01.png'
+Time: 00:15.47 (Saving: 00:00.08)
+
+Fra:1 Mem:30.54M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Carpet floor
+Fra:1 Mem:30.54M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround
+Fra:1 Mem:30.54M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround.001
+Fra:1 Mem:30.56M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier
+Fra:1 Mem:30.56M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.001
+Fra:1 Mem:30.56M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.002
+Fra:1 Mem:30.56M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.003
+Fra:1 Mem:30.57M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.001
+Fra:1 Mem:30.57M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding
+Fra:1 Mem:30.57M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.002
+Fra:1 Mem:30.57M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding.001
+Fra:1 Mem:30.57M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.004
+Fra:1 Mem:30.57M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.005
+Fra:1 Mem:30.57M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding.002
+Fra:1 Mem:30.58M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess ceiling
+Fra:1 Mem:30.59M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut bed base
+Fra:1 Mem:30.61M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mattress
+Fra:1 Mem:30.64M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet
+Fra:1 Mem:30.65M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow
+Fra:1 Mem:30.69M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.001
+Fra:1 Mem:30.72M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.001
+Fra:1 Mem:31.02M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.002
+Fra:1 Mem:31.12M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.003
+Fra:1 Mem:31.05M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut bed base.001
+Fra:1 Mem:31.06M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mattress.001
+Fra:1 Mem:31.08M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet.001
+Fra:1 Mem:31.40M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.002
+Fra:1 Mem:31.47M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.004
+Fra:1 Mem:31.51M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.005
+Fra:1 Mem:31.43M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.003
+Fra:1 Mem:31.50M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.007
+Fra:1 Mem:31.51M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sheet folded foot band.001
+Fra:1 Mem:31.55M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bedside cabinet
+Fra:1 Mem:31.58M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer pull
+Fra:1 Mem:31.58M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Phone base
+Fra:1 Mem:31.66M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Handset
+Fra:1 Mem:31.69M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Clock
+Fra:1 Mem:31.68M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit
+Fra:1 Mem:31.73M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit.001
+Fra:1 Mem:31.72M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain filtered daylight
+Fra:1 Mem:31.69M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Flower stem
+Fra:1 Mem:31.69M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | White flower
+Fra:1 Mem:31.72M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold frame.001
+Fra:1 Mem:31.80M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ivory mat.001
+Fra:1 Mem:31.81M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Black print field.001
+Fra:1 Mem:31.79M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | White flower.001
+Fra:1 Mem:31.80M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window recess
+Fra:1 Mem:31.80M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat
+Fra:1 Mem:31.87M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.002
+Fra:1 Mem:31.86M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.003
+Fra:1 Mem:31.85M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.004
+Fra:1 Mem:31.90M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.005
+Fra:1 Mem:31.91M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.001
+Fra:1 Mem:31.91M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.007
+Fra:1 Mem:31.95M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce
+Fra:1 Mem:31.91M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.009
+Fra:1 Mem:31.91M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Warm ceiling fixture
+Fra:1 Mem:31.98M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade.002
+Fra:1 Mem:31.97M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.010
+Fra:1 Mem:32.03M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade.001
+Fra:1 Mem:32.09M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.011
+Fra:1 Mem:32.18M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade
+Fra:1 Mem:32.19M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.012
+Fra:1 Mem:32.16M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.013
+Fra:1 Mem:32.24M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.014
+Fra:1 Mem:32.24M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.015
+Fra:1 Mem:32.24M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.016
+Fra:1 Mem:32.26M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.017
+Fra:1 Mem:32.33M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.018
+Fra:1 Mem:32.33M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.019
+Fra:1 Mem:32.33M (Peak 32.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.020
+Fra:1 Mem:32.41M (Peak 32.41M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.021
+Fra:1 Mem:32.42M (Peak 32.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.022
+Fra:1 Mem:32.43M (Peak 32.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.024
+Fra:1 Mem:32.52M (Peak 32.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.025
+Fra:1 Mem:32.50M (Peak 32.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.026
+Fra:1 Mem:32.49M (Peak 32.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.027
+Fra:1 Mem:32.54M (Peak 32.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.003
+Fra:1 Mem:32.58M (Peak 32.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pelmet
+Fra:1 Mem:32.63M (Peak 32.63M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side
+Fra:1 Mem:32.63M (Peak 32.63M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side.001
+Fra:1 Mem:32.65M (Peak 32.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet back
+Fra:1 Mem:32.65M (Peak 32.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.001
+Fra:1 Mem:32.64M (Peak 32.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.002
+Fra:1 Mem:32.69M (Peak 32.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front
+Fra:1 Mem:32.71M (Peak 32.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.002
+Fra:1 Mem:32.74M (Peak 32.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle
+Fra:1 Mem:32.82M (Peak 32.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.001
+Fra:1 Mem:32.82M (Peak 32.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.001
+Fra:1 Mem:32.86M (Peak 32.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.002
+Fra:1 Mem:32.87M (Peak 32.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.002
+Fra:1 Mem:32.89M (Peak 32.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.003
+Fra:1 Mem:32.90M (Peak 32.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.003
+Fra:1 Mem:32.91M (Peak 32.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | CRT body
+Fra:1 Mem:32.98M (Peak 32.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk surface
+Fra:1 Mem:32.99M (Peak 32.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg
+Fra:1 Mem:32.97M (Peak 32.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.001
+Fra:1 Mem:32.98M (Peak 32.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.001
+Fra:1 Mem:33.04M (Peak 33.04M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.002
+Fra:1 Mem:33.11M (Peak 33.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.003
+Fra:1 Mem:33.12M (Peak 33.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair seat
+Fra:1 Mem:33.15M (Peak 33.14M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg
+Fra:1 Mem:33.16M (Peak 33.16M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.001
+Fra:1 Mem:33.22M (Peak 33.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back post
+Fra:1 Mem:33.22M (Peak 33.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.002
+Fra:1 Mem:33.22M (Peak 33.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.003
+Fra:1 Mem:33.24M (Peak 33.24M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back post.001
+Fra:1 Mem:33.23M (Peak 33.24M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back
+Fra:1 Mem:33.33M (Peak 33.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coffee appliance
+Fra:1 Mem:33.37M (Peak 33.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coffee pot
+Fra:1 Mem:33.37M (Peak 33.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Entry dark doorway
+Fra:1 Mem:33.37M (Peak 33.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door inset
+Fra:1 Mem:33.37M (Peak 33.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle
+Fra:1 Mem:33.42M (Peak 33.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC housing
+Fra:1 Mem:33.44M (Peak 33.44M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent
+Fra:1 Mem:33.42M (Peak 33.44M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent.002
+Fra:1 Mem:33.44M (Peak 33.44M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wall art frame
+Fra:1 Mem:33.46M (Peak 33.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wall art inset
+Fra:1 Mem:33.45M (Peak 33.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan downrod
+Fra:1 Mem:33.44M (Peak 33.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Motor
+Fra:1 Mem:33.46M (Peak 33.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:26.08M (Peak 33.46M) | Time:00:00.01 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:26.06M (Peak 33.46M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:1.74M, Peak:1.74M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:2.99M, Peak:4.14M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:2.99M, Peak:4.14M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:2.99M, Peak:4.14M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.68M, Peak:4.68M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.68M, Peak:4.68M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.91M, Peak:4.99M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:27.99M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:27.99M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:78.17M (Peak 78.17M) | Time:00:00.45 | Remaining:00:10.18 | Mem:55.09M, Peak:55.09M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:11.64 | Mem:55.09M, Peak:55.09M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:11.64 | Mem:55.09M, Peak:55.09M | Scene, ViewLayer | Finished
+Saved: '/home/ikumi/astra-indoor-reconstruction/rooms/room_002/runs/run_001/renders/view_02.png'
+Time: 00:11.68 (Saving: 00:00.03)
+
+Fra:1 Mem:30.54M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Carpet floor
+Fra:1 Mem:30.54M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain side wall
+Fra:1 Mem:30.54M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall
+Fra:1 Mem:30.54M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround
+Fra:1 Mem:30.54M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround.001
+Fra:1 Mem:30.56M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround.002
+Fra:1 Mem:30.56M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier
+Fra:1 Mem:30.57M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.001
+Fra:1 Mem:30.59M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.002
+Fra:1 Mem:30.59M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.003
+Fra:1 Mem:30.59M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding
+Fra:1 Mem:30.59M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding
+Fra:1 Mem:30.59M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.002
+Fra:1 Mem:30.59M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding.001
+Fra:1 Mem:30.59M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.004
+Fra:1 Mem:30.59M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.005
+Fra:1 Mem:30.59M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding.002
+Fra:1 Mem:30.60M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Circular tray ceiling
+Fra:1 Mem:30.60M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mattress
+Fra:1 Mem:30.62M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet
+Fra:1 Mem:30.64M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam
+Fra:1 Mem:30.89M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.001
+Fra:1 Mem:30.96M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.001
+Fra:1 Mem:30.97M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.002
+Fra:1 Mem:30.99M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.003
+Fra:1 Mem:31.02M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sheet folded foot band
+Fra:1 Mem:31.02M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut bed base.001
+Fra:1 Mem:31.07M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mattress.001
+Fra:1 Mem:31.10M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet.001
+Fra:1 Mem:31.12M (Peak 31.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.005
+Fra:1 Mem:31.37M (Peak 31.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.003
+Fra:1 Mem:31.47M (Peak 31.47M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.006
+Fra:1 Mem:31.55M (Peak 31.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.007
+Fra:1 Mem:31.52M (Peak 31.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sheet folded foot band.001
+Fra:1 Mem:31.55M (Peak 31.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bedside top
+Fra:1 Mem:31.55M (Peak 31.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer
+Fra:1 Mem:31.61M (Peak 31.61M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Handset
+Fra:1 Mem:31.64M (Peak 31.64M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Clock
+Fra:1 Mem:31.66M (Peak 31.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit
+Fra:1 Mem:31.64M (Peak 31.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit.002
+Fra:1 Mem:31.67M (Peak 31.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit.003
+Fra:1 Mem:31.66M (Peak 31.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold frame
+Fra:1 Mem:31.71M (Peak 31.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain filtered daylight
+Fra:1 Mem:31.72M (Peak 31.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ivory mat
+Fra:1 Mem:31.73M (Peak 31.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Black print field
+Fra:1 Mem:31.73M (Peak 31.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.003
+Fra:1 Mem:31.76M (Peak 31.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.002
+Fra:1 Mem:31.73M (Peak 31.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.001
+Fra:1 Mem:31.79M (Peak 31.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce
+Fra:1 Mem:31.76M (Peak 31.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold frame.001
+Fra:1 Mem:31.75M (Peak 31.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Warm ceiling fixture
+Fra:1 Mem:31.75M (Peak 31.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade.002
+Fra:1 Mem:31.77M (Peak 31.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Flower stem.001
+Fra:1 Mem:31.79M (Peak 31.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | White flower.001
+Fra:1 Mem:31.79M (Peak 31.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.001
+Fra:1 Mem:31.83M (Peak 31.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.002
+Fra:1 Mem:31.83M (Peak 31.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade.001
+Fra:1 Mem:31.88M (Peak 31.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade
+Fra:1 Mem:31.88M (Peak 31.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.003
+Fra:1 Mem:31.88M (Peak 31.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.004
+Fra:1 Mem:31.97M (Peak 31.97M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.005
+Fra:1 Mem:32.00M (Peak 32.00M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.006
+Fra:1 Mem:32.03M (Peak 32.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.007
+Fra:1 Mem:32.00M (Peak 32.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.008
+Fra:1 Mem:32.04M (Peak 32.04M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.009
+Fra:1 Mem:32.02M (Peak 32.04M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.004
+Fra:1 Mem:32.05M (Peak 32.05M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.010
+Fra:1 Mem:32.10M (Peak 32.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.011
+Fra:1 Mem:32.16M (Peak 32.16M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.012
+Fra:1 Mem:32.23M (Peak 32.23M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.013
+Fra:1 Mem:32.24M (Peak 32.24M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.014
+Fra:1 Mem:32.28M (Peak 32.28M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.015
+Fra:1 Mem:32.30M (Peak 32.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.016
+Fra:1 Mem:32.29M (Peak 32.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.017
+Fra:1 Mem:32.33M (Peak 32.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.018
+Fra:1 Mem:32.35M (Peak 32.35M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.019
+Fra:1 Mem:32.34M (Peak 32.35M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.021
+Fra:1 Mem:32.39M (Peak 32.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.024
+Fra:1 Mem:32.42M (Peak 32.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.025
+Fra:1 Mem:32.48M (Peak 32.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.003
+Fra:1 Mem:32.48M (Peak 32.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.026
+Fra:1 Mem:32.46M (Peak 32.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.027
+Fra:1 Mem:32.54M (Peak 32.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pelmet
+Fra:1 Mem:32.58M (Peak 32.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side
+Fra:1 Mem:32.57M (Peak 32.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side.001
+Fra:1 Mem:32.62M (Peak 32.62M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.002
+Fra:1 Mem:32.63M (Peak 32.63M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.001
+Fra:1 Mem:32.69M (Peak 32.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.002
+Fra:1 Mem:32.70M (Peak 32.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.003
+Fra:1 Mem:32.76M (Peak 32.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.001
+Fra:1 Mem:32.74M (Peak 32.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front
+Fra:1 Mem:32.76M (Peak 32.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle
+Fra:1 Mem:32.82M (Peak 32.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.001
+Fra:1 Mem:32.81M (Peak 32.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.001
+Fra:1 Mem:32.84M (Peak 32.84M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.002
+Fra:1 Mem:32.86M (Peak 32.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.002
+Fra:1 Mem:32.87M (Peak 32.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.003
+Fra:1 Mem:32.93M (Peak 32.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.003
+Fra:1 Mem:32.98M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | CRT body
+Fra:1 Mem:33.01M (Peak 33.01M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curved CRT screen
+Fra:1 Mem:32.99M (Peak 33.01M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade
+Fra:1 Mem:33.00M (Peak 33.01M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg
+Fra:1 Mem:33.03M (Peak 33.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.001
+Fra:1 Mem:33.09M (Peak 33.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.002
+Fra:1 Mem:33.14M (Peak 33.14M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.003
+Fra:1 Mem:33.15M (Peak 33.15M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair seat
+Fra:1 Mem:33.19M (Peak 33.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg
+Fra:1 Mem:33.17M (Peak 33.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Motor
+Fra:1 Mem:33.18M (Peak 33.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back post
+Fra:1 Mem:33.19M (Peak 33.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan downrod
+Fra:1 Mem:33.16M (Peak 33.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.003
+Fra:1 Mem:33.27M (Peak 33.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wall art inset
+Fra:1 Mem:33.30M (Peak 33.30M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wall art frame
+Fra:1 Mem:33.34M (Peak 33.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back
+Fra:1 Mem:33.43M (Peak 33.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coffee appliance
+Fra:1 Mem:33.38M (Peak 33.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coffee pot
+Fra:1 Mem:33.41M (Peak 33.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Entry dark doorway
+Fra:1 Mem:33.46M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door inset
+Fra:1 Mem:33.43M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent.002
+Fra:1 Mem:33.44M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle
+Fra:1 Mem:33.45M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent.001
+Fra:1 Mem:33.49M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent
+Fra:1 Mem:33.46M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:25.38M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:25.38M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:25.38M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:25.38M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:26.08M (Peak 33.49M) | Time:00:00.01 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:26.06M (Peak 33.49M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:26.07M (Peak 33.49M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:26.07M (Peak 33.49M) | Time:00:00.01 | Mem:1.74M, Peak:1.74M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:26.07M (Peak 33.49M) | Time:00:00.01 | Mem:2.99M, Peak:4.14M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:26.07M (Peak 33.49M) | Time:00:00.01 | Mem:2.99M, Peak:4.14M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:2.99M, Peak:4.14M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.68M, Peak:4.68M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.68M, Peak:4.68M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.01 | Mem:4.91M, Peak:4.99M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:27.99M (Peak 33.49M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:27.99M (Peak 33.49M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:78.17M (Peak 78.17M) | Time:00:00.55 | Remaining:00:12.36 | Mem:55.09M, Peak:55.09M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:16.19 | Mem:55.09M, Peak:55.09M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:16.19 | Mem:55.09M, Peak:55.09M | Scene, ViewLayer | Finished
+Saved: '/home/ikumi/astra-indoor-reconstruction/rooms/room_002/runs/run_001/renders/view_03.png'
+Time: 00:16.23 (Saving: 00:00.04)
+
+Fra:1 Mem:30.54M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Carpet floor
+Fra:1 Mem:30.54M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround
+Fra:1 Mem:30.54M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround.002
+Fra:1 Mem:30.58M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier
+Fra:1 Mem:30.57M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.001
+Fra:1 Mem:30.58M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.003
+Fra:1 Mem:30.58M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding
+Fra:1 Mem:30.58M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.001
+Fra:1 Mem:30.58M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding
+Fra:1 Mem:30.59M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.002
+Fra:1 Mem:30.59M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding.001
+Fra:1 Mem:30.59M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.004
+Fra:1 Mem:30.59M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.005
+Fra:1 Mem:30.61M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding.002
+Fra:1 Mem:30.61M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess ceiling
+Fra:1 Mem:30.63M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut bed base
+Fra:1 Mem:30.63M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mattress
+Fra:1 Mem:30.64M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet
+Fra:1 Mem:30.65M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow
+Fra:1 Mem:30.71M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam
+Fra:1 Mem:31.03M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.001
+Fra:1 Mem:31.03M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.001
+Fra:1 Mem:31.04M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.002
+Fra:1 Mem:31.05M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.003
+Fra:1 Mem:31.08M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut bed base.001
+Fra:1 Mem:31.11M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mattress.001
+Fra:1 Mem:31.19M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet.001
+Fra:1 Mem:31.18M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.002
+Fra:1 Mem:31.39M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.004
+Fra:1 Mem:31.45M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.005
+Fra:1 Mem:31.51M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.003
+Fra:1 Mem:31.55M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.006
+Fra:1 Mem:31.52M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sheet folded foot band.001
+Fra:1 Mem:31.50M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bedside cabinet
+Fra:1 Mem:31.54M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain filtered daylight
+Fra:1 Mem:31.60M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bedside top
+Fra:1 Mem:31.61M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.003
+Fra:1 Mem:31.59M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.002
+Fra:1 Mem:31.62M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.001
+Fra:1 Mem:31.60M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer
+Fra:1 Mem:31.60M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce
+Fra:1 Mem:31.61M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Warm ceiling fixture
+Fra:1 Mem:31.62M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade.002
+Fra:1 Mem:31.62M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Phone base
+Fra:1 Mem:31.67M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade.001
+Fra:1 Mem:31.76M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Clock
+Fra:1 Mem:31.74M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade
+Fra:1 Mem:31.76M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit
+Fra:1 Mem:31.75M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.004
+Fra:1 Mem:31.79M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit.002
+Fra:1 Mem:31.86M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold frame
+Fra:1 Mem:31.81M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ivory mat
+Fra:1 Mem:31.82M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Black print field
+Fra:1 Mem:31.84M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | White flower
+Fra:1 Mem:31.86M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ivory mat.001
+Fra:1 Mem:31.86M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Black print field.001
+Fra:1 Mem:31.86M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | White flower.001
+Fra:1 Mem:31.86M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window recess
+Fra:1 Mem:31.88M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat
+Fra:1 Mem:31.92M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.002
+Fra:1 Mem:31.90M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.003
+Fra:1 Mem:31.94M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.004
+Fra:1 Mem:32.03M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.005
+Fra:1 Mem:32.05M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.007
+Fra:1 Mem:32.05M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.008
+Fra:1 Mem:32.09M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.009
+Fra:1 Mem:32.09M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.011
+Fra:1 Mem:32.17M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.012
+Fra:1 Mem:32.18M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.013
+Fra:1 Mem:32.27M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.014
+Fra:1 Mem:32.23M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.015
+Fra:1 Mem:32.30M (Peak 32.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.016
+Fra:1 Mem:32.35M (Peak 32.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.017
+Fra:1 Mem:32.38M (Peak 32.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.018
+Fra:1 Mem:32.36M (Peak 32.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.002
+Fra:1 Mem:32.39M (Peak 32.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.019
+Fra:1 Mem:32.42M (Peak 32.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.020
+Fra:1 Mem:32.44M (Peak 32.44M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.021
+Fra:1 Mem:32.47M (Peak 32.47M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.022
+Fra:1 Mem:32.48M (Peak 32.48M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.023
+Fra:1 Mem:32.54M (Peak 32.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.024
+Fra:1 Mem:32.53M (Peak 32.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.025
+Fra:1 Mem:32.58M (Peak 32.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.026
+Fra:1 Mem:32.62M (Peak 32.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.027
+Fra:1 Mem:32.60M (Peak 32.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side
+Fra:1 Mem:32.62M (Peak 32.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side.001
+Fra:1 Mem:32.61M (Peak 32.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet back
+Fra:1 Mem:32.66M (Peak 32.66M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.001
+Fra:1 Mem:32.66M (Peak 32.66M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal
+Fra:1 Mem:32.68M (Peak 32.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.001
+Fra:1 Mem:32.75M (Peak 32.75M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.002
+Fra:1 Mem:32.80M (Peak 32.80M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.003
+Fra:1 Mem:32.79M (Peak 32.80M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front
+Fra:1 Mem:32.83M (Peak 32.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle
+Fra:1 Mem:32.82M (Peak 32.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.001
+Fra:1 Mem:32.85M (Peak 32.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.002
+Fra:1 Mem:32.87M (Peak 32.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.002
+Fra:1 Mem:32.88M (Peak 32.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.003
+Fra:1 Mem:32.89M (Peak 32.89M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade
+Fra:1 Mem:32.89M (Peak 32.89M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curved CRT screen
+Fra:1 Mem:32.90M (Peak 32.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg
+Fra:1 Mem:33.07M (Peak 33.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.001
+Fra:1 Mem:33.09M (Peak 33.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.002
+Fra:1 Mem:33.12M (Peak 33.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.003
+Fra:1 Mem:33.12M (Peak 33.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg
+Fra:1 Mem:33.11M (Peak 33.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.001
+Fra:1 Mem:33.12M (Peak 33.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back post
+Fra:1 Mem:33.21M (Peak 33.21M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.002
+Fra:1 Mem:33.28M (Peak 33.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.003
+Fra:1 Mem:33.27M (Peak 33.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan downrod
+Fra:1 Mem:33.32M (Peak 33.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back post.001
+Fra:1 Mem:33.34M (Peak 33.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wall art inset
+Fra:1 Mem:33.33M (Peak 33.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back
+Fra:1 Mem:33.32M (Peak 33.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wall art frame
+Fra:1 Mem:33.33M (Peak 33.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coffee pot
+Fra:1 Mem:33.31M (Peak 33.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Entry dark doorway
+Fra:1 Mem:33.38M (Peak 33.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door inset
+Fra:1 Mem:33.49M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle
+Fra:1 Mem:33.43M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC housing
+Fra:1 Mem:33.49M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent.001
+Fra:1 Mem:33.47M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent.002
+Fra:1 Mem:33.46M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:25.38M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:25.38M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:25.38M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:25.38M (Peak 33.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:25.50M (Peak 33.49M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:25.54M (Peak 33.49M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:26.08M (Peak 33.49M) | Time:00:00.01 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:26.06M (Peak 33.49M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:26.07M (Peak 33.49M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:26.07M (Peak 33.49M) | Time:00:00.01 | Mem:1.74M, Peak:1.74M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:26.07M (Peak 33.49M) | Time:00:00.01 | Mem:3.11M, Peak:4.26M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:26.07M (Peak 33.49M) | Time:00:00.01 | Mem:3.11M, Peak:4.26M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:3.11M, Peak:4.26M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.72M, Peak:4.72M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.80M, Peak:4.80M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:27.67M (Peak 33.49M) | Time:00:00.01 | Mem:4.80M, Peak:4.80M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.02 | Mem:5.03M, Peak:5.11M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:27.98M (Peak 33.49M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:27.99M (Peak 33.49M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:27.99M (Peak 33.49M) | Time:00:00.02 | Mem:5.11M, Peak:5.11M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:78.17M (Peak 78.17M) | Time:00:00.74 | Remaining:00:16.67 | Mem:55.21M, Peak:55.21M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:18.76 | Mem:55.21M, Peak:55.21M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:18.76 | Mem:55.21M, Peak:55.21M | Scene, ViewLayer | Finished
+Saved: '/home/ikumi/astra-indoor-reconstruction/rooms/room_002/runs/run_001/renders/view_04.png'
+Time: 00:18.80 (Saving: 00:00.04)
+
+Fra:1 Mem:30.54M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Carpet floor
+Fra:1 Mem:30.54M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall
+Fra:1 Mem:30.54M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arched stone surround.002
+Fra:1 Mem:30.56M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier
+Fra:1 Mem:30.56M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.001
+Fra:1 Mem:30.56M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.002
+Fra:1 Mem:30.57M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stone pier.003
+Fra:1 Mem:30.57M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding
+Fra:1 Mem:30.57M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.001
+Fra:1 Mem:30.57M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding
+Fra:1 Mem:30.57M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.003
+Fra:1 Mem:30.58M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side moulding.005
+Fra:1 Mem:30.58M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TV wall moulding.002
+Fra:1 Mem:30.58M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Circular tray ceiling
+Fra:1 Mem:30.61M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess ceiling
+Fra:1 Mem:30.61M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut bed base
+Fra:1 Mem:30.61M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mattress
+Fra:1 Mem:30.65M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet
+Fra:1 Mem:30.67M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam
+Fra:1 Mem:30.66M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.001
+Fra:1 Mem:30.72M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.001
+Fra:1 Mem:31.00M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain filtered daylight
+Fra:1 Mem:31.05M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sheet folded foot band
+Fra:1 Mem:31.05M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.003
+Fra:1 Mem:31.05M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.002
+Fra:1 Mem:31.07M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce.001
+Fra:1 Mem:31.08M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recess cove bounce
+Fra:1 Mem:31.08M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Warm ceiling fixture
+Fra:1 Mem:31.08M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade.002
+Fra:1 Mem:31.15M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan lamp shade.001
+Fra:1 Mem:31.16M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut bed base.001
+Fra:1 Mem:31.12M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rumpled draped cotton sheet.001
+Fra:1 Mem:31.33M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.002
+Fra:1 Mem:31.34M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.004
+Fra:1 Mem:31.52M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.004
+Fra:1 Mem:31.59M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.005
+Fra:1 Mem:31.57M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow.003
+Fra:1 Mem:31.64M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.006
+Fra:1 Mem:31.63M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pillow piped seam.007
+Fra:1 Mem:31.67M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sheet folded foot band.001
+Fra:1 Mem:31.65M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bedside cabinet
+Fra:1 Mem:31.67M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bedside top
+Fra:1 Mem:31.71M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer
+Fra:1 Mem:31.78M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer pull
+Fra:1 Mem:31.81M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Phone base
+Fra:1 Mem:31.75M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit
+Fra:1 Mem:31.75M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.003
+Fra:1 Mem:31.80M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit.002
+Fra:1 Mem:31.78M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Digital digit.003
+Fra:1 Mem:31.79M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Black print field
+Fra:1 Mem:31.79M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Flower stem
+Fra:1 Mem:31.79M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | White flower
+Fra:1 Mem:31.83M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold frame.001
+Fra:1 Mem:31.87M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ivory mat.001
+Fra:1 Mem:31.86M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Black print field.001
+Fra:1 Mem:31.92M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Flower stem.001
+Fra:1 Mem:31.92M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | White flower.001
+Fra:1 Mem:31.94M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat
+Fra:1 Mem:31.94M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.001
+Fra:1 Mem:31.95M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.002
+Fra:1 Mem:31.95M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.004
+Fra:1 Mem:32.01M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.005
+Fra:1 Mem:32.08M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.007
+Fra:1 Mem:32.10M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.008
+Fra:1 Mem:32.21M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.009
+Fra:1 Mem:32.16M (Peak 32.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.011
+Fra:1 Mem:32.20M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.013
+Fra:1 Mem:32.22M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.014
+Fra:1 Mem:32.28M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.015
+Fra:1 Mem:32.26M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Walnut fan blade.001
+Fra:1 Mem:32.30M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.016
+Fra:1 Mem:32.34M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.017
+Fra:1 Mem:32.39M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.018
+Fra:1 Mem:32.42M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.020
+Fra:1 Mem:32.40M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.021
+Fra:1 Mem:32.50M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.022
+Fra:1 Mem:32.50M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.023
+Fra:1 Mem:32.51M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.024
+Fra:1 Mem:32.58M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.025
+Fra:1 Mem:32.60M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.026
+Fra:1 Mem:32.61M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pleat.027
+Fra:1 Mem:32.66M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curtain pelmet
+Fra:1 Mem:32.63M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side
+Fra:1 Mem:32.66M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet side.001
+Fra:1 Mem:32.72M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet back
+Fra:1 Mem:32.73M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal
+Fra:1 Mem:32.74M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.002
+Fra:1 Mem:32.73M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cabinet horizontal.003
+Fra:1 Mem:32.72M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle
+Fra:1 Mem:32.76M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Motor
+Fra:1 Mem:32.82M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.001
+Fra:1 Mem:32.86M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer front.002
+Fra:1 Mem:32.88M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan downrod
+Fra:1 Mem:32.89M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drawer brass handle.002
+Fra:1 Mem:32.97M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wall art inset
+Fra:1 Mem:32.95M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Curved CRT screen
+Fra:1 Mem:32.95M (Peak 32.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk surface
+Fra:1 Mem:33.01M (Peak 33.00M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wall art frame
+Fra:1 Mem:33.02M (Peak 33.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg
+Fra:1 Mem:33.07M (Peak 33.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.001
+Fra:1 Mem:33.07M (Peak 33.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Desk leg.003
+Fra:1 Mem:33.12M (Peak 33.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg
+Fra:1 Mem:33.23M (Peak 33.23M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.001
+Fra:1 Mem:33.27M (Peak 33.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent.002
+Fra:1 Mem:33.22M (Peak 33.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair leg.002
+Fra:1 Mem:33.25M (Peak 33.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back post.001
+Fra:1 Mem:33.29M (Peak 33.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent.001
+Fra:1 Mem:33.27M (Peak 33.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Chair back
+Fra:1 Mem:33.28M (Peak 33.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coffee appliance
+Fra:1 Mem:33.35M (Peak 33.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC vent
+Fra:1 Mem:33.30M (Peak 33.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Entry dark doorway
+Fra:1 Mem:33.34M (Peak 33.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door inset
+Fra:1 Mem:33.35M (Peak 33.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AC housing
+Fra:1 Mem:33.36M (Peak 33.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle
+Fra:1 Mem:33.46M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:25.38M (Peak 33.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:25.50M (Peak 33.46M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:25.54M (Peak 33.46M) | Time:00:00.01 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:26.08M (Peak 33.46M) | Time:00:00.01 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:26.06M (Peak 33.46M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:0.60M, Peak:0.60M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:1.74M, Peak:1.74M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:2.99M, Peak:4.14M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:26.07M (Peak 33.46M) | Time:00:00.01 | Mem:2.99M, Peak:4.14M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:2.99M, Peak:4.14M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.60M, Peak:4.60M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.68M, Peak:4.68M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:27.67M (Peak 33.46M) | Time:00:00.01 | Mem:4.68M, Peak:4.68M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.91M, Peak:4.99M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:27.98M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:27.99M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:27.99M (Peak 33.46M) | Time:00:00.01 | Mem:4.99M, Peak:4.99M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:78.17M (Peak 78.17M) | Time:00:00.73 | Remaining:00:16.57 | Mem:55.09M, Peak:55.09M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:20.07 | Mem:55.09M, Peak:55.09M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:99.26M (Peak 130.91M) | Time:00:20.07 | Mem:55.09M, Peak:55.09M | Scene, ViewLayer | Finished
+Saved: '/home/ikumi/astra-indoor-reconstruction/rooms/room_002/runs/run_001/renders/view_05.png'
+Time: 00:20.11 (Saving: 00:00.04)
+
+
+
+Blender quit

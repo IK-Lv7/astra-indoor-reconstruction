@@ -1,0 +1,169 @@
+{
+  "image": "renders/view_02.png",
+  "camera": {
+    "name": "02 Television and desk",
+    "location": [
+      4.36,
+      1.58,
+      1.64
+    ],
+    "rotation_euler": [
+      1.5112,
+      0.0,
+      0.7049
+    ],
+    "lens_mm": 23.0,
+    "sensor_width_mm": 36.0,
+    "clip_start": 0.10000000149011612
+  },
+  "resolution": [
+    960,
+    720
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        0.0,
+        651.6,
+        960.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.9049,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        0.0,
+        477.8,
+        169.3,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.6636,
+        0.1763,
+        1.0
+      ]
+    },
+    {
+      "class": "dresser",
+      "instance_id": "TV armoire",
+      "bbox_px": [
+        484.8,
+        4.9,
+        854.3,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.505,
+        0.0068,
+        0.8899,
+        1.0
+      ]
+    },
+    {
+      "class": "tv",
+      "instance_id": "CRT television",
+      "bbox_px": [
+        547.5,
+        243.5,
+        756.0,
+        407.3
+      ],
+      "bbox_normalized": [
+        0.5703,
+        0.3381,
+        0.7875,
+        0.5657
+      ]
+    },
+    {
+      "class": "table",
+      "instance_id": "Writing desk",
+      "bbox_px": [
+        321.7,
+        434.9,
+        546.5,
+        633.1
+      ],
+      "bbox_normalized": [
+        0.3351,
+        0.604,
+        0.5693,
+        0.8794
+      ]
+    },
+    {
+      "class": "chair",
+      "instance_id": "Desk chair",
+      "bbox_px": [
+        310.2,
+        422.7,
+        425.9,
+        634.6
+      ],
+      "bbox_normalized": [
+        0.3231,
+        0.5871,
+        0.4437,
+        0.8813
+      ]
+    },
+    {
+      "class": "coffee_maker",
+      "instance_id": "Coffee maker",
+      "bbox_px": [
+        357.5,
+        406.2,
+        412.8,
+        456.9
+      ],
+      "bbox_normalized": [
+        0.3724,
+        0.5641,
+        0.4299,
+        0.6346
+      ]
+    },
+    {
+      "class": "door",
+      "instance_id": "Entry door",
+      "bbox_px": [
+        319.7,
+        260.5,
+        386.1,
+        541.7
+      ],
+      "bbox_normalized": [
+        0.333,
+        0.3618,
+        0.4022,
+        0.7523
+      ]
+    },
+    {
+      "class": "ceiling_fan",
+      "instance_id": "Ceiling fan",
+      "bbox_px": [
+        0.0,
+        0.0,
+        427.1,
+        101.1
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.4449,
+        0.1404
+      ]
+    }
+  ]
+}

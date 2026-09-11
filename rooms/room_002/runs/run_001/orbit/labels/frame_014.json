@@ -1,0 +1,29 @@
+{
+  "image": "frames/frame_014.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "dresser",
+      "instance_id": "TV armoire",
+      "bbox_px": [
+        0.0,
+        0.0,
+        534.8,
+        480.0
+      ]
+    },
+    {
+      "class": "tv",
+      "instance_id": "CRT television",
+      "bbox_px": [
+        122.8,
+        0.0,
+        446.1,
+        315.2
+      ]
+    }
+  ]
+}

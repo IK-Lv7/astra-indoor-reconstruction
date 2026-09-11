@@ -1,0 +1,185 @@
+{
+  "image": "renders/view_03.png",
+  "camera": {
+    "name": "03 Curtain and ceiling",
+    "location": [
+      0.42,
+      3.15,
+      1.65
+    ],
+    "rotation_euler": [
+      1.6106,
+      0.0,
+      -2.0154
+    ],
+    "lens_mm": 22.0,
+    "sensor_width_mm": 36.0,
+    "clip_start": 0.10000000149011612
+  },
+  "resolution": [
+    960,
+    720
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        312.7,
+        423.9,
+        828.3,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.3257,
+        0.5888,
+        0.8628,
+        1.0
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        438.9,
+        477.0,
+        960.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.4572,
+        0.6624,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "Central nightstand",
+      "bbox_px": [
+        680.5,
+        544.1,
+        904.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.7088,
+        0.7557,
+        0.9417,
+        1.0
+      ]
+    },
+    {
+      "class": "telephone",
+      "instance_id": "Telephone",
+      "bbox_px": [
+        724.6,
+        529.7,
+        794.5,
+        570.3
+      ],
+      "bbox_normalized": [
+        0.7548,
+        0.7357,
+        0.8276,
+        0.7921
+      ]
+    },
+    {
+      "class": "clock",
+      "instance_id": "Alarm clock",
+      "bbox_px": [
+        802.0,
+        545.5,
+        863.6,
+        587.4
+      ],
+      "bbox_normalized": [
+        0.8355,
+        0.7576,
+        0.8996,
+        0.8159
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 1.22",
+      "bbox_px": [
+        654.7,
+        291.4,
+        710.2,
+        398.9
+      ],
+      "bbox_normalized": [
+        0.682,
+        0.4048,
+        0.7398,
+        0.5541
+      ]
+    },
+    {
+      "class": "window",
+      "instance_id": "Curtained window",
+      "bbox_px": [
+        218.3,
+        238.7,
+        450.2,
+        630.2
+      ],
+      "bbox_normalized": [
+        0.2274,
+        0.3315,
+        0.4689,
+        0.8753
+      ]
+    },
+    {
+      "class": "dresser",
+      "instance_id": "TV armoire",
+      "bbox_px": [
+        0.0,
+        0.0,
+        41.2,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.043,
+        1.0
+      ]
+    },
+    {
+      "class": "tv",
+      "instance_id": "CRT television",
+      "bbox_px": [
+        0.0,
+        276.3,
+        7.3,
+        507.2
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.3837,
+        0.0076,
+        0.7044
+      ]
+    },
+    {
+      "class": "ceiling_fan",
+      "instance_id": "Ceiling fan",
+      "bbox_px": [
+        206.0,
+        0.0,
+        688.0,
+        211.1
+      ],
+      "bbox_normalized": [
+        0.2146,
+        0.0,
+        0.7167,
+        0.2932
+      ]
+    }
+  ]
+}

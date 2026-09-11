@@ -1,0 +1,59 @@
+{
+  "image": "frames/frame_004.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        70.0,
+        211.1,
+        628.4,
+        480.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "Central nightstand",
+      "bbox_px": [
+        565.9,
+        319.9,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "telephone",
+      "instance_id": "Telephone",
+      "bbox_px": [
+        587.7,
+        313.0,
+        640.0,
+        357.0
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 1.22",
+      "bbox_px": [
+        438.5,
+        73.0,
+        509.4,
+        184.1
+      ]
+    },
+    {
+      "class": "window",
+      "instance_id": "Curtained window",
+      "bbox_px": [
+        0.0,
+        0.0,
+        231.1,
+        480.0
+      ]
+    }
+  ]
+}

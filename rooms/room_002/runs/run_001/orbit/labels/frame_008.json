@@ -1,0 +1,39 @@
+{
+  "image": "frames/frame_008.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        376.6,
+        225.4,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "window",
+      "instance_id": "Curtained window",
+      "bbox_px": [
+        258.8,
+        0.0,
+        572.7,
+        452.7
+      ]
+    },
+    {
+      "class": "dresser",
+      "instance_id": "TV armoire",
+      "bbox_px": [
+        0.0,
+        0.0,
+        44.3,
+        480.0
+      ]
+    }
+  ]
+}

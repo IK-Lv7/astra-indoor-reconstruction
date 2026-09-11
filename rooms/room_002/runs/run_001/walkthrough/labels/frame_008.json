@@ -1,0 +1,79 @@
+{
+  "image": "frames/frame_008.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        0.0,
+        209.8,
+        374.1,
+        480.0
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        370.8,
+        220.6,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "Central nightstand",
+      "bbox_px": [
+        322.0,
+        293.4,
+        447.0,
+        459.3
+      ]
+    },
+    {
+      "class": "telephone",
+      "instance_id": "Telephone",
+      "bbox_px": [
+        340.2,
+        287.4,
+        385.7,
+        317.0
+      ]
+    },
+    {
+      "class": "clock",
+      "instance_id": "Alarm clock",
+      "bbox_px": [
+        398.0,
+        288.6,
+        433.1,
+        315.1
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 1.22",
+      "bbox_px": [
+        212.6,
+        79.2,
+        272.9,
+        180.4
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 3.58",
+      "bbox_px": [
+        546.3,
+        57.2,
+        640.0,
+        182.1
+      ]
+    }
+  ]
+}

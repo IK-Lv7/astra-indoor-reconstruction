@@ -1,0 +1,89 @@
+{
+  "image": "frames/frame_026.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "Bed left",
+      "bbox_px": [
+        0.0,
+        219.3,
+        269.2,
+        480.0
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "Bed right",
+      "bbox_px": [
+        265.9,
+        211.3,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "Central nightstand",
+      "bbox_px": [
+        193.0,
+        293.4,
+        318.0,
+        459.3
+      ]
+    },
+    {
+      "class": "telephone",
+      "instance_id": "Telephone",
+      "bbox_px": [
+        199.2,
+        291.0,
+        246.2,
+        321.9
+      ]
+    },
+    {
+      "class": "clock",
+      "instance_id": "Alarm clock",
+      "bbox_px": [
+        256.7,
+        285.4,
+        291.8,
+        310.9
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 1.22",
+      "bbox_px": [
+        0.0,
+        57.2,
+        93.7,
+        182.1
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "Botanical print 3.58",
+      "bbox_px": [
+        367.1,
+        79.2,
+        427.4,
+        180.4
+      ]
+    },
+    {
+      "class": "air_conditioner",
+      "instance_id": "Air conditioner",
+      "bbox_px": [
+        596.6,
+        0.0,
+        640.0,
+        69.2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+room_id: room_002
+name: "Twin-bed hotel room with arched headboard wall"
+description: >
+  Two cream-covered beds, three stone-pattern arches, burgundy curtains,
+  a dark walnut CRT television cabinet and desk, and a circular tray ceiling with fan.
+photos:
+  source: "User supplied local photos; user stated usage permission in this conversation. Original publisher and redistribution terms not specified."
+  count: 3
+  input_dir: photos/input
+  validation_dir: photos/validation
+  test_dir: photos/test
+dimensions:
+  status: estimated
+  notes: >
+    Estimated 4.8 m along X by 4.6 m along Y; ceiling 2.85 m, tray 3.02 m.
+    Headboard wall at Y=0, TV/desk at Y=4.6. After photo-handedness reflection,
+    curtain wall is X=4.8 and AC wall X=0. Clear cross-aisle Y=2.6..3.5.
+known_gaps:
+  - No measured dimensions or camera calibration.
+  - Entrance corridor geometry is simplified; unseen bathroom is not reconstructed.
+  - Botanical artwork and cracked-stone pattern are approximations.
+  - Cloth folds and small appliances are simplified editable geometry.
+  - Procedural Blender materials are not fully represented by GLB export.
+detection_classes: [bed, nightstand, telephone, clock, picture, window, dresser, tv, table, chair, coffee_maker, door, air_conditioner, ceiling_fan]
+runs:
+  - runs/run_001
