@@ -93,11 +93,29 @@
         "ffmpeg -framerate 12 -i orbit/frames_labeled/frame_%03d.png -vf 'fps=12,scale=640:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse' -loop 0 orbit/orbit_labeled.gif"
       ]
     },
-    "gallery": "index.html"
+    "gallery": "index.html",
+    "walkthrough_demo": {
+      "note": "Added by Claude Code after run_001 delivery, in response to feedback that the orbit demo (rotation only, fixed point) reads as just a 360-degree camera. This demo instead dollies down the room's clear aisle (X=1.0, Y 0.45-3.15, ping-pong) while the look-at target sweeps side to side between the dresser and bed walls.",
+      "script": "walkthrough_render.py",
+      "file": "walkthrough/walkthrough.gif",
+      "labeled_file": "walkthrough/walkthrough_labeled.gif",
+      "frames": ["walkthrough/frames/frame_*.png (gitignored)", "walkthrough/frames_labeled/frame_*.png (gitignored)"],
+      "labels": ["walkthrough/labels/frame_*.json", "walkthrough/labels.json"],
+      "frame_count": 60,
+      "run_command": "blender -b rooms/room_001/runs/run_001/models/scene.blend --python rooms/room_001/runs/run_001/walkthrough_render.py",
+      "draw_command": "python3 rooms/room_001/runs/run_001/draw_walkthrough_labels.py",
+      "assemble_commands": [
+        "ffmpeg -framerate 12 -i frames/frame_%03d.png -vf \"fps=12,scale=480:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=128[p];[s1][p]paletteuse=dither=bayer\" -loop 0 walkthrough.gif",
+        "ffmpeg -framerate 12 -i frames_labeled/frame_%03d.png -vf \"fps=12,scale=480:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=128[p];[s1][p]paletteuse=dither=bayer\" -loop 0 walkthrough_labeled.gif"
+      ],
+      "assemble_cwd": "rooms/room_001/runs/run_001/walkthrough",
+      "engine": "EEVEE (same rationale as orbit_render.py -- fast, no Cycles grain)"
+    }
   },
   "human_intervention": [
     "User explicitly approved run_010 preview and requested full generation",
-    "No further measurements or manual edits supplied"
+    "No further measurements or manual edits supplied",
+    "User later asked for a moving-camera demo since the orbit GIF alone read as a fixed 360-degree camera; walkthrough_render.py added and iterated once (initial lateral sweep range brought the camera too close to the dresser-top vase/lamp, causing a distorted close-up at wide-angle FOV; narrowed the sweep range and increased look-ahead distance to fix)"
   ],
   "duration": {
     "started_at": "2026-09-11T13:29:57.822098+09:00",

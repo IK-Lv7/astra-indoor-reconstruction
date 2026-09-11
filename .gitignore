@@ -8,5 +8,7 @@ work/
 *.zip
 rooms/*/runs/*/orbit/frames/
 rooms/*/runs/*/orbit/frames_labeled/
+rooms/*/runs/*/walkthrough/frames/
+rooms/*/runs/*/walkthrough/frames_labeled/
 /room_frames/
 

@@ -33,6 +33,7 @@ runs/run_NNN/
   label_views.py
   orbit_render.py        # optional but recommended for the room's hero run
   draw_orbit_labels.py   # optional -- draws orbit/labels/*.json boxes onto the orbit frames
+  walkthrough_render.py  # optional -- moving-camera demo; see note below on why it exists
   models/                # scene.blend, scene.glb
   renders/                # view_*.png
   labels/                 # view_*.json, labels.json
@@ -105,6 +106,21 @@ Python may not have Pillow) draws those boxes onto the frames into
 `orbit/frames_labeled/`, which gets assembled into `orbit_labeled.gif`
 the same way as the plain GIF. Copy both scripts unchanged into a new
 run, same as `label_views.py`/`orbit_render.py`.
+
+**A fixed-point orbit alone can read as "just a 360-degree camera."**
+`walkthrough_render.py` (see `room_001/run_001`) instead moves the camera
+along a path through the room's open floor space (a ping-pong dolly down
+the clear aisle in that room, with the look-at target sweeping side to
+side) while still reusing the same per-frame label-JSON approach as
+`orbit_render.py`. This demonstrates novel-*position* rendering, not just
+novel-angle-from-one-spot, which is closer to the actual pitch of this
+project. Like `orbit_render.py`, its path needs per-room tuning: pick
+waypoints inside the room's actual clear floor space (check `room.yaml`'s
+dimensions and any documented aisle), and keep the look-ahead distance
+long enough that the camera doesn't end up staring point-blank at a
+nearby object with a wide-angle lens — a look target too close to a
+tall/decorative object (a floor vase, a lamp) produces a distorted,
+frame-filling close-up rather than a natural glance toward it.
 
 **GLB export needs numpy in Blender's Python.** If `export_scene.gltf`
 fails with `ModuleNotFoundError: No module named 'numpy'`, it's an

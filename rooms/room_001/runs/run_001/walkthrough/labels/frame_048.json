@@ -1,0 +1,49 @@
+{
+  "image": "frames/frame_048.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "window",
+      "instance_id": "window_01",
+      "bbox_px": [
+        68.9,
+        0.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "bed_01",
+      "bbox_px": [
+        0.0,
+        90.9,
+        290.2,
+        480.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "nightstand_01",
+      "bbox_px": [
+        0.0,
+        200.3,
+        150.4,
+        415.3
+      ]
+    },
+    {
+      "class": "lamp",
+      "instance_id": "bedside_lamp_01",
+      "bbox_px": [
+        0.0,
+        43.5,
+        90.0,
+        242.6
+      ]
+    }
+  ]
+}

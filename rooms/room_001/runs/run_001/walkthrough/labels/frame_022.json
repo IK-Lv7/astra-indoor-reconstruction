@@ -1,0 +1,29 @@
+{
+  "image": "frames/frame_022.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "bed_01",
+      "bbox_px": [
+        357.8,
+        0.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "nightstand_02",
+      "bbox_px": [
+        571.7,
+        40.9,
+        640.0,
+        289.6
+      ]
+    }
+  ]
+}

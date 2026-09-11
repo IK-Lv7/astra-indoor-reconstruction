@@ -4,11 +4,12 @@ A research prototype that reconstructs a real room into an editable Blender scen
 handful of reference photos, using AI-generated Blender Python code (via Astra) that's
 reviewed and refined against rendered output.
 
-![360-degree pan demo](rooms/room_001/runs/run_001/orbit/orbit.gif)
+![Walkthrough demo](rooms/room_001/runs/run_001/walkthrough/walkthrough.gif)
 
-A bedroom reconstructed from two reference photos, viewed from a fixed interior point
-looking freely in any direction (`room_001` / `run_001`) — demonstrating that the
-reconstruction can be rendered from novel angles, not just the ones the source photos covered.
+A bedroom reconstructed from two reference photos, walked through from a moving camera
+(`room_001` / `run_001`) — demonstrating that the reconstruction can be rendered from any
+position and direction in the room, not just the angles the source photos covered. A
+fixed-point 360° pan is also available: [orbit.gif](rooms/room_001/runs/run_001/orbit/orbit.gif).
 
 ### Built from two photos
 
@@ -18,14 +19,15 @@ The two reference photos (left) and the reconstructed Blender scene rendered fro
 matching camera angles (right). See [rooms/room_001/room.yaml](rooms/room_001/room.yaml)
 for photo provenance/rights.
 
-### Detection labels, visualized across the same pan
+### Detection labels, visualized across the same walkthrough
 
-![360-degree pan with detection boxes drawn on](rooms/room_001/runs/run_001/orbit/orbit_labeled.gif)
+![Walkthrough with detection boxes drawn on](rooms/room_001/runs/run_001/walkthrough/walkthrough_labeled.gif)
 
-Each frame of the pan above, with the projected 2D bounding boxes for every tagged object
-(`bed`, `dresser`, `lamp`, `nightstand`, `mirror`, `picture`, `rug`, `vase`, `window`, `door`)
-drawn on. Produced by `orbit_render.py` (per-frame label JSON) + `draw_orbit_labels.py`
-(draws the boxes) — see [AGENTS.md](AGENTS.md).
+Each frame of the walkthrough above, with the projected 2D bounding boxes for every tagged
+object (`bed`, `dresser`, `lamp`, `nightstand`, `mirror`, `picture`, `rug`, `vase`, `window`,
+`door`) drawn on. Produced by `walkthrough_render.py` (per-frame label JSON) +
+`draw_walkthrough_labels.py` (draws the boxes) — see [AGENTS.md](AGENTS.md). The fixed-point
+orbit has the same labeled treatment: [orbit_labeled.gif](rooms/room_001/runs/run_001/orbit/orbit_labeled.gif).
 
 ## What's here
 
