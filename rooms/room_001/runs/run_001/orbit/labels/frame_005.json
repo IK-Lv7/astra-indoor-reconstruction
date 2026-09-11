@@ -1,0 +1,49 @@
+{
+  "image": "frames/frame_005.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "bed",
+      "instance_id": "bed_01",
+      "bbox_px": [
+        147.5,
+        202.7,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "nightstand_02",
+      "bbox_px": [
+        293.9,
+        298.1,
+        425.9,
+        480.0
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "headboard_picture_02",
+      "bbox_px": [
+        541.5,
+        11.7,
+        640.0,
+        158.1
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "headboard_picture_03",
+      "bbox_px": [
+        424.0,
+        27.4,
+        537.5,
+        159.6
+      ]
+    }
+  ]
+}

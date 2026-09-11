@@ -1,0 +1,15 @@
+{
+  "baseline": "run_010",
+  "result": "PASS",
+  "objects": 276,
+  "mesh_objects": 252,
+  "instances": 15,
+  "checks": [
+    "Object names/types and parent relationships identical",
+    "World matrices identical to seven decimal places",
+    "Stored mesh vertex coordinates and topology hash identical",
+    "Camera intrinsics and light settings identical"
+  ],
+  "baseline_snapshot_sha256": "5bc3821199d1c66bf85f95d43f7433225bf100d883b44610a1427669e9d9f2e8",
+  "new_snapshot_sha256": "5bc3821199d1c66bf85f95d43f7433225bf100d883b44610a1427669e9d9f2e8"
+}

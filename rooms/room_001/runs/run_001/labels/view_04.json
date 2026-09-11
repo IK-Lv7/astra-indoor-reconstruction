@@ -1,0 +1,201 @@
+{
+  "image": "renders/view_04.png",
+  "camera": {
+    "name": "04 New doorway",
+    "location": [
+      0.47,
+      3.48,
+      1.62
+    ],
+    "rotation_euler": [
+      1.3893,
+      -0.0,
+      -2.337
+    ],
+    "lens_mm": 20.0,
+    "sensor_width_mm": 36.0,
+    "clip_start": 0.03999999910593033
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "detections": [
+    {
+      "class": "window",
+      "instance_id": "window_01",
+      "bbox_px": [
+        683.7,
+        0.0,
+        1280.0,
+        667.3
+      ],
+      "bbox_normalized": [
+        0.5342,
+        0.0,
+        1.0,
+        0.9267
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "bed_01",
+      "bbox_px": [
+        161.6,
+        262.6,
+        977.9,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.1262,
+        0.3647,
+        0.764,
+        1.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "nightstand_01",
+      "bbox_px": [
+        558.9,
+        363.8,
+        715.2,
+        541.1
+      ],
+      "bbox_normalized": [
+        0.4366,
+        0.5052,
+        0.5587,
+        0.7515
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "nightstand_02",
+      "bbox_px": [
+        0.0,
+        443.2,
+        253.1,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.6156,
+        0.1978,
+        1.0
+      ]
+    },
+    {
+      "class": "lamp",
+      "instance_id": "bedside_lamp_01",
+      "bbox_px": [
+        574.4,
+        229.5,
+        696.4,
+        383.5
+      ],
+      "bbox_normalized": [
+        0.4488,
+        0.3187,
+        0.5441,
+        0.5326
+      ]
+    },
+    {
+      "class": "dresser",
+      "instance_id": "dresser_01",
+      "bbox_px": [
+        1021.1,
+        387.7,
+        1280.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.7977,
+        0.5384,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "class": "rug",
+      "instance_id": "rug_01",
+      "bbox_px": [
+        614.1,
+        690.8,
+        1141.9,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.4798,
+        0.9595,
+        0.8921,
+        1.0
+      ]
+    },
+    {
+      "class": "vase",
+      "instance_id": "vase_01",
+      "bbox_px": [
+        1229.8,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.9608,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "headboard_picture_01",
+      "bbox_px": [
+        445.7,
+        67.9,
+        550.4,
+        215.1
+      ],
+      "bbox_normalized": [
+        0.3482,
+        0.0943,
+        0.43,
+        0.2987
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "headboard_picture_02",
+      "bbox_px": [
+        308.5,
+        44.1,
+        444.9,
+        213.3
+      ],
+      "bbox_normalized": [
+        0.241,
+        0.0612,
+        0.3475,
+        0.2963
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "headboard_picture_03",
+      "bbox_px": [
+        124.6,
+        12.1,
+        308.9,
+        211.0
+      ],
+      "bbox_normalized": [
+        0.0974,
+        0.0168,
+        0.2414,
+        0.2931
+      ]
+    }
+  ]
+}

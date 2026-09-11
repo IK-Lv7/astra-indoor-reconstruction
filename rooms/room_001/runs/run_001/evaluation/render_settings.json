@@ -1,0 +1,18 @@
+{
+  "engine": "CYCLES",
+  "denoiser": "OPENIMAGEDENOISE",
+  "samples": 24,
+  "device": "CPU",
+  "blender": "4.5.3 LTS",
+  "resolution": [
+    1280,
+    720
+  ],
+  "cameras": [
+    "01 Reference bed",
+    "02 Reference dresser",
+    "03 New window corner",
+    "04 New doorway",
+    "05 New bed overview"
+  ]
+}

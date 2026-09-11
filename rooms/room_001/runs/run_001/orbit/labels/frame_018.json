@@ -1,0 +1,29 @@
+{
+  "image": "frames/frame_018.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "door",
+      "instance_id": "door_01",
+      "bbox_px": [
+        44.2,
+        0.0,
+        476.0,
+        480.0
+      ]
+    },
+    {
+      "class": "dresser",
+      "instance_id": "dresser_01",
+      "bbox_px": [
+        0.0,
+        390.9,
+        141.2,
+        480.0
+      ]
+    }
+  ]
+}

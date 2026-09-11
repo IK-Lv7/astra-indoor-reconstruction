@@ -1,0 +1,128 @@
+{
+  "run_id": "run_001",
+  "room_id": "room_001",
+  "created_at": "2026-09-11T13:29:57.822098+09:00",
+  "tool": "Codex",
+  "model": "GPT-6 (exact snapshot not exposed)",
+  "task": "Full five-view and labeled-orbit delivery of user-approved run_010 appearance",
+  "inputs": {
+    "photos": [
+      {
+        "path": "../../photos/input/output_frame_0533.png",
+        "sha256": "f5234b809e6cae7c17c1a2c2f2acc956ad623d30138046801896677f13015ac4"
+      },
+      {
+        "path": "../../photos/input/output_frame_0538.png",
+        "sha256": "9d314a27e84a3e27857d9474518fb47ee7f0f55ed57f31cae0ba8430e6dad60b"
+      }
+    ],
+    "prompt": "prompt.md",
+    "approved_scene": "../run_010/models/scene.blend",
+    "approved_scene_sha256": "375fee6014766fc5da667eaf882dda74ed4f9f2fce560de6afca6d8d89c6b861",
+    "approved_image": "../run_010/renders/view_02.png",
+    "instructions": {
+      "path": "../../../../AGENTS.md",
+      "sha256": "39742fcb4226f6967532438d630dd93667f5bfa9987d46f98c6e118bb40c2468"
+    }
+  },
+  "code": {
+    "entrypoint": "build_scene.py",
+    "starting_point": "run_010 frozen scene; run_010 label/orbit/drawing infrastructure",
+    "blender_version": "4.5.3 LTS",
+    "blender_binary": "/home/ikumi/.local/opt/blender-material-study/blender-4.5.3-linux-x64/blender",
+    "run_command": "/home/ikumi/.local/opt/blender-material-study/blender-4.5.3-linux-x64/blender -b -t 8 --python rooms/room_001/runs/run_001/build_scene.py",
+    "renderer": "Cycles + OpenImageDenoise, 24 samples, same CPU device as approved run",
+    "orbit_change": "Generic --keep-scene-engine option retains approved Cycles renderer rather than default EEVEE; all projection/path/label logic unchanged",
+    "denoiser_guard": "bpy.app.build_options flag with _cycles.with_openimagedenoise capability fallback for official Blender 4.5"
+  },
+  "outputs": {
+    "models": [
+      "models/scene.blend",
+      "models/scene.glb"
+    ],
+    "renders": [
+      "renders/view_01.png",
+      "renders/view_02.png",
+      "renders/view_03.png",
+      "renders/view_04.png",
+      "renders/view_05.png"
+    ],
+    "labels": {
+      "files": [
+        "labels/view_01.json",
+        "labels/view_02.json",
+        "labels/view_03.json",
+        "labels/view_04.json",
+        "labels/view_05.json",
+        "labels/labels.json"
+      ],
+      "run_command": "/home/ikumi/.local/opt/blender-material-study/blender-4.5.3-linux-x64/blender -b rooms/room_001/runs/run_001/models/scene.blend --python rooms/room_001/runs/run_001/label_views.py",
+      "instances": 15,
+      "classes": [
+        "bed",
+        "door",
+        "dresser",
+        "lamp",
+        "mirror",
+        "nightstand",
+        "picture",
+        "rug",
+        "vase",
+        "window"
+      ]
+    },
+    "orbit_demo": {
+      "files": [
+        "orbit/orbit.gif",
+        "orbit/orbit_labeled.gif"
+      ],
+      "frames": [
+        "orbit/frames/frame_*.png",
+        "orbit/frames_labeled/frame_*.png"
+      ],
+      "labels": [
+        "orbit/labels/frame_*.json",
+        "orbit/labels.json"
+      ],
+      "frame_count": 36,
+      "run_command": "/home/ikumi/.local/opt/blender-material-study/blender-4.5.3-linux-x64/blender -b -t 8 rooms/room_001/runs/run_001/models/scene.blend --python rooms/room_001/runs/run_001/orbit_render.py -- --keep-scene-engine",
+      "draw_command": "python rooms/room_001/runs/run_001/draw_orbit_labels.py",
+      "assemble_cwd": "rooms/room_001/runs/run_001",
+      "assemble_commands": [
+        "ffmpeg -framerate 12 -i orbit/frames/frame_%03d.png -vf 'fps=12,scale=640:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse' -loop 0 orbit/orbit.gif",
+        "ffmpeg -framerate 12 -i orbit/frames_labeled/frame_%03d.png -vf 'fps=12,scale=640:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse' -loop 0 orbit/orbit_labeled.gif"
+      ]
+    },
+    "gallery": "index.html"
+  },
+  "human_intervention": [
+    "User explicitly approved run_010 preview and requested full generation",
+    "No further measurements or manual edits supplied"
+  ],
+  "duration": {
+    "started_at": "2026-09-11T13:29:57.822098+09:00",
+    "status": "complete",
+    "completed_at": "2026-09-11T13:35:54.923671+09:00",
+    "elapsed_seconds": 357
+  },
+  "revisions": [
+    "Expand approved single-view scene to full five-view output in new run_011",
+    "Retain Cycles/OIDN for the orbit to preserve the approved lighting/reflection behavior"
+  ],
+  "status": "complete",
+  "validation": {
+    "approved_view": "view_02 pixel-identical to user-approved run_010; evaluation/approved_view_comparison.json",
+    "scene": "Geometry, material assignments, transforms, hierarchy, camera/light settings identical to approved baseline; evaluation/geometry_verification.json",
+    "models": "GLB header validated and imported into clean Blender (252 meshes)",
+    "static_images": "Five 1280x720 PNGs decoded",
+    "labels": "Five static and 36 orbit views; rectangles within image bounds; per-frame orbit JSON agrees with combined JSON",
+    "orbit": "Both 36-frame 640x480 GIFs and 72 source/annotated PNGs decoded; Cycles/OIDN used",
+    "visual_checks": [
+      "view_01, view_03, view_05",
+      "orbit frames 000,018,027",
+      "annotated frame 000"
+    ],
+    "gallery": "All image and download links resolve",
+    "input_integrity": "Photo and approved source .blend hashes verified unchanged"
+  }
+}

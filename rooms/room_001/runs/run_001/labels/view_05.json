@@ -1,0 +1,153 @@
+{
+  "image": "renders/view_05.png",
+  "camera": {
+    "name": "05 New bed overview",
+    "location": [
+      0.91,
+      0.57,
+      1.73
+    ],
+    "rotation_euler": [
+      1.2858,
+      -0.0,
+      -0.9635
+    ],
+    "lens_mm": 23.0,
+    "sensor_width_mm": 36.0,
+    "clip_start": 0.03999999910593033
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "detections": [
+    {
+      "class": "window",
+      "instance_id": "window_01",
+      "bbox_px": [
+        1268.6,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.9911,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "bed_01",
+      "bbox_px": [
+        0.0,
+        190.4,
+        966.3,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.2645,
+        0.755,
+        1.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "nightstand_01",
+      "bbox_px": [
+        888.9,
+        415.1,
+        1183.5,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.6944,
+        0.5765,
+        0.9246,
+        1.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "nightstand_02",
+      "bbox_px": [
+        345.3,
+        318.3,
+        549.7,
+        546.8
+      ],
+      "bbox_normalized": [
+        0.2697,
+        0.442,
+        0.4295,
+        0.7594
+      ]
+    },
+    {
+      "class": "lamp",
+      "instance_id": "bedside_lamp_01",
+      "bbox_px": [
+        955.4,
+        166.0,
+        1205.9,
+        492.6
+      ],
+      "bbox_normalized": [
+        0.7464,
+        0.2306,
+        0.9421,
+        0.6842
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "headboard_picture_01",
+      "bbox_px": [
+        807.4,
+        0.0,
+        1010.1,
+        132.7
+      ],
+      "bbox_normalized": [
+        0.6308,
+        0.0,
+        0.7892,
+        0.1843
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "headboard_picture_02",
+      "bbox_px": [
+        654.5,
+        0.0,
+        805.7,
+        131.2
+      ],
+      "bbox_normalized": [
+        0.5113,
+        0.0,
+        0.6295,
+        0.1823
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "headboard_picture_03",
+      "bbox_px": [
+        525.6,
+        0.0,
+        647.7,
+        130.1
+      ],
+      "bbox_normalized": [
+        0.4106,
+        0.0,
+        0.506,
+        0.1806
+      ]
+    }
+  ]
+}

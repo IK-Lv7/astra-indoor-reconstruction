@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+work/
+.venv/
+.env
+*.zip
+rooms/*/runs/*/orbit/frames/
+rooms/*/runs/*/orbit/frames_labeled/
+/room_frames/
+

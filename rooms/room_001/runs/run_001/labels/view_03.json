@@ -1,0 +1,185 @@
+{
+  "image": "renders/view_03.png",
+  "camera": {
+    "name": "03 New window corner",
+    "location": [
+      3.05,
+      0.48,
+      1.7
+    ],
+    "rotation_euler": [
+      1.3535,
+      -0.0,
+      0.8081
+    ],
+    "lens_mm": 21.0,
+    "sensor_width_mm": 36.0,
+    "clip_start": 0.03999999910593033
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "detections": [
+    {
+      "class": "door",
+      "instance_id": "door_01",
+      "bbox_px": [
+        531.9,
+        66.4,
+        687.7,
+        528.0
+      ],
+      "bbox_normalized": [
+        0.4156,
+        0.0922,
+        0.5373,
+        0.7333
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "bed_01",
+      "bbox_px": [
+        349.4,
+        328.0,
+        1280.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.273,
+        0.4556,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "class": "nightstand",
+      "instance_id": "nightstand_02",
+      "bbox_px": [
+        1253.1,
+        489.4,
+        1280.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.979,
+        0.6797,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "class": "lamp",
+      "instance_id": "bedside_lamp_01",
+      "bbox_px": [
+        897.4,
+        407.9,
+        1280.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.7011,
+        0.5665,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "class": "dresser",
+      "instance_id": "dresser_01",
+      "bbox_px": [
+        37.5,
+        307.3,
+        616.3,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.0293,
+        0.4268,
+        0.4814,
+        1.0
+      ]
+    },
+    {
+      "class": "rug",
+      "instance_id": "rug_01",
+      "bbox_px": [
+        305.5,
+        556.7,
+        743.9,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.2386,
+        0.7732,
+        0.5812,
+        1.0
+      ]
+    },
+    {
+      "class": "mirror",
+      "instance_id": "mirror_01",
+      "bbox_px": [
+        130.0,
+        0.0,
+        481.6,
+        346.6
+      ],
+      "bbox_normalized": [
+        0.1016,
+        0.0,
+        0.3763,
+        0.4813
+      ]
+    },
+    {
+      "class": "lamp",
+      "instance_id": "dresser_lamp_01",
+      "bbox_px": [
+        24.8,
+        103.0,
+        257.7,
+        383.9
+      ],
+      "bbox_normalized": [
+        0.0194,
+        0.1431,
+        0.2014,
+        0.5333
+      ]
+    },
+    {
+      "class": "vase",
+      "instance_id": "vase_01",
+      "bbox_px": [
+        419.2,
+        131.0,
+        577.6,
+        339.0
+      ],
+      "bbox_normalized": [
+        0.3275,
+        0.182,
+        0.4512,
+        0.4709
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "dresser_picture_01",
+      "bbox_px": [
+        0.0,
+        0.0,
+        73.4,
+        206.5
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.0574,
+        0.2868
+      ]
+    }
+  ]
+}

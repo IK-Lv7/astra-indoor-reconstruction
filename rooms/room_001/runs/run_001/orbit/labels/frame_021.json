@@ -1,0 +1,49 @@
+{
+  "image": "frames/frame_021.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "door",
+      "instance_id": "door_01",
+      "bbox_px": [
+        325.4,
+        0.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "dresser",
+      "instance_id": "dresser_01",
+      "bbox_px": [
+        0.0,
+        361.4,
+        309.7,
+        480.0
+      ]
+    },
+    {
+      "class": "mirror",
+      "instance_id": "mirror_01",
+      "bbox_px": [
+        0.0,
+        0.0,
+        168.4,
+        370.3
+      ]
+    },
+    {
+      "class": "vase",
+      "instance_id": "vase_01",
+      "bbox_px": [
+        0.0,
+        0.0,
+        261.5,
+        480.0
+      ]
+    }
+  ]
+}

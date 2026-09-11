@@ -1,0 +1,56 @@
+room_id: room_001
+name: "白いベッドと鏡付き収納の寝室"
+description: >
+  2枚の640x360動画フレームを参照した寝室の手作業による再構成。
+  黒いアーチ型金属ベッド、白い寝具、大きな窓とカーテン、
+  グレーグリーンの引き出し収納、壁鏡、卓上ランプを配置。
+photos:
+  source: >
+    ユーザー提供の output_frame_0533.png と output_frame_0538.png。
+    出典媒体・URLおよびライセンス名称は未提示。
+    2026-09-11、リポジトリへの収録・再配布の許諾を確認する質問に対し
+    ユーザーが「利用許可はある」と回答。ユーザーの許諾確認に基づき使用。今回の再生成依頼でも「使用許諾もある」と明言。
+  count: 2
+  input_dir: photos/input
+  validation_dir: photos/validation
+  test_dir: photos/test
+dimensions:
+  status: estimated
+  notes: >
+    室内幅3.6 m (X)、奥行3.7 m (Y)、高さ2.7 m (Z)。
+    ベッドのマットレスを約2.12 x 1.62 mと仮定した目視推定で実測値ではない。
+    ベッド頭側の壁をX=3.6、窓壁をY=0、収納の壁をX=0に配置。
+    ベッド足元X=1.30と収納前面X=0.675の間が通路。
+known_gaps:
+  - 写真のカメラ内部パラメータ・撮影位置・実測寸法は不明。
+  - 背後の壁、天井全体、ドア周辺の奥行きは推定。
+  - 写真で見えない側のベッドサイド収納は対称配置を仮定。
+  - 寝具の皺、絵画、鏡内の反射、枝の形状は近似。
+  - 外部の植栽や景色は再構成していない。窓にはガラス形状あり。
+  - 独立した検証・テスト写真および正解形状は提供されていない。
+detection_classes:
+  - bed
+  - nightstand
+  - dresser
+  - mirror
+  - lamp
+  - window
+  - door
+  - vase
+  - picture
+  - rug
+runs:
+  - runs/run_001  # current and only run -- see provenance note below
+
+provenance:
+  note: >
+    This room went through many intermediate runs (originally scaffolded as
+    room_002; later Astra-generated dining-room mix-up recovered and
+    discarded; then lighting, materials, and single-view comparison passes
+    numbered run_004 through run_011). Once the lighting/reflection result
+    in the old run_011 was approved, the room was reset to a single clean
+    run_001 on 2026-09-11 and every intermediate run was deleted -- they
+    added no value once superseded, and kept them around, only bloated the
+    repo and its history. See AGENTS.md for the guardrail added after an
+    earlier incident here (never treat a literal rooms/room_001/... example
+    path as a copy target for a different room).

@@ -1,0 +1,79 @@
+{
+  "image": "frames/frame_028.png",
+  "resolution": [
+    640,
+    480
+  ],
+  "detections": [
+    {
+      "class": "window",
+      "instance_id": "window_01",
+      "bbox_px": [
+        0.0,
+        0.0,
+        268.4,
+        480.0
+      ]
+    },
+    {
+      "class": "bed",
+      "instance_id": "bed_01",
+      "bbox_px": [
+        0.0,
+        291.5,
+        98.6,
+        480.0
+      ]
+    },
+    {
+      "class": "dresser",
+      "instance_id": "dresser_01",
+      "bbox_px": [
+        246.5,
+        262.3,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "mirror",
+      "instance_id": "mirror_01",
+      "bbox_px": [
+        394.7,
+        0.0,
+        640.0,
+        433.5
+      ]
+    },
+    {
+      "class": "lamp",
+      "instance_id": "dresser_lamp_01",
+      "bbox_px": [
+        259.7,
+        78.8,
+        408.9,
+        290.0
+      ]
+    },
+    {
+      "class": "vase",
+      "instance_id": "vase_01",
+      "bbox_px": [
+        452.7,
+        0.0,
+        640.0,
+        480.0
+      ]
+    },
+    {
+      "class": "picture",
+      "instance_id": "dresser_picture_01",
+      "bbox_px": [
+        332.8,
+        0.0,
+        392.4,
+        163.7
+      ]
+    }
+  ]
+}
