@@ -42,6 +42,10 @@ estimates from the photos, refined through iteration. Unseen surfaces are inferr
 materials are procedural approximations. Object-detection *training* (as opposed to label
 generation) is not yet implemented.
 
+## Additional room
+
+[room_002: twin-bed hotel room](rooms/room_002/README.md) — reconstructed from three input photos, with editable models, five views, detection labels, an orbit and a moving-camera demo.
+
 ## Layout
 
 ```text
@@ -63,6 +67,11 @@ See [AGENTS.md](AGENTS.md) for the actual conventions this repo follows, and
 ## Roadmap
 
 See [docs/roadmap.md](docs/roadmap.md).
+
+## Contributing
+
+Issues and PRs are welcome — new rooms, pipeline fixes, better labeling/eval tooling.
+See [CONTRIBUTING.md](CONTRIBUTING.md) before opening one.
 
 ## License
 
